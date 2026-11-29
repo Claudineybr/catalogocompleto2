@@ -2,38 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-11-19T09:21:15+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-tp1e21.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-11-19T09:23:29+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-ponto-cego-tp02e-02.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-11-19T09:25:49+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-ponto-cego-tp02e-06.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-11-19T09:28:22+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-ponto-cego-tp02e-11.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-11-19T09:30:35+00:00",
       "tipo": "http_esgotado",
       "url": "https://marcosx7.blogspot.com/2025/04/arc-ponto-cego-tp02e15.html",
@@ -4619,55 +4587,84 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp14e04.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-11-29T02:02:37+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4944,
+      "completo": true
+    },
+    {
+      "quando": "2026-11-29T02:03:17+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e12.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-29T02:05:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-29T02:13:49+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 117,
-      "ok": 91,
-      "429": 6,
+      "requisicoes": 93,
+      "ok": 71,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 6,
+      "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 6,
-      "proxy_hit": 5,
-      "proxmint_listas": 12,
+      "proxy_fallback": 2,
+      "proxy_hit": 1,
+      "proxmint_listas": 5,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 15,
-      "playwright_skip": 2,
-      "episodios_tp_encontrados": 12,
-      "proxy_validados": 92,
+      "http_necessario": 7,
+      "playwright_skip": 6,
+      "episodios_tp_encontrados": 0,
+      "proxy_validados": 43,
       "robo": "series",
-      "quando": "2026-11-28T21:16:37+00:00",
-      "duracao_min": 35.8
+      "quando": "2026-11-29T02:13:49+00:00",
+      "duracao_min": 27.4
     },
     "acumulado": {
-      "requisicoes": 7060,
-      "ok": 4353,
-      "429": 353,
+      "requisicoes": 7153,
+      "ok": 4424,
+      "429": 355,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 353,
+      "falhas_definitivas": 355,
       "html_invalido": 2,
       "serie_inconsistente": 70,
       "conflitos": 4,
-      "proxy_fallback": 353,
-      "proxy_hit": 232,
-      "proxmint_listas": 896,
+      "proxy_fallback": 355,
+      "proxy_hit": 233,
+      "proxmint_listas": 901,
       "link_em_a_href": 1,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 13262,
       "feed_hit": 2,
-      "http_necessario": 902,
-      "playwright_skip": 375,
+      "http_necessario": 909,
+      "playwright_skip": 381,
       "episodios_tp_encontrados": 18528,
-      "proxy_validados": 6493
+      "proxy_validados": 6536
     }
   }
 }
