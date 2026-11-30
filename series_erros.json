@@ -5,35 +5,6 @@
       "quando": "2026-11-19T09:59:47+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13_13.html",
-      "temp_href": 1,
-      "ep_href": 13,
-      "temp_titulo": 1,
-      "ep_titulo": 15
-    },
-    {
-      "quando": "2026-11-19T09:59:47+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
-      "numero_href": 20,
-      "numero_texto": 21,
-      "texto": "Episódio 21 - Motim na Capital"
-    },
-    {
-      "quando": "2026-11-19T09:59:47+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e25_13.html",
-      "temp_href": 1,
-      "ep_href": 25,
-      "temp_titulo": 1,
-      "ep_titulo": 26
-    },
-    {
-      "quando": "2026-11-19T09:59:47+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
       "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e26.html",
       "temp_href": 1,
       "ep_href": 26,
@@ -4610,6 +4581,27 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-11-30T09:33:44+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4944,
+      "completo": true
+    },
+    {
+      "quando": "2026-11-30T09:33:59+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-11-30T09:41:59+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4633,32 +4625,32 @@
       "http_necessario": 1,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 57,
+      "proxy_validados": 44,
       "robo": "series",
-      "quando": "2026-11-30T00:59:49+00:00",
+      "quando": "2026-11-30T09:41:59+00:00",
       "duracao_min": 24.4
     },
     "acumulado": {
-      "requisicoes": 7413,
-      "ok": 4621,
-      "429": 358,
+      "requisicoes": 7499,
+      "ok": 4686,
+      "429": 359,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 358,
+      "falhas_definitivas": 359,
       "html_invalido": 2,
       "serie_inconsistente": 70,
       "conflitos": 4,
-      "proxy_fallback": 358,
+      "proxy_fallback": 359,
       "proxy_hit": 233,
-      "proxmint_listas": 913,
+      "proxmint_listas": 917,
       "link_em_a_href": 1,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 13262,
       "feed_hit": 2,
-      "http_necessario": 914,
+      "http_necessario": 915,
       "playwright_skip": 383,
       "episodios_tp_encontrados": 18528,
-      "proxy_validados": 6685
+      "proxy_validados": 6729
     }
   }
 }
