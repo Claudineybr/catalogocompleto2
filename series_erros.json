@@ -2,29 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-11-19T10:12:19+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-11-19T10:21:56+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4926,
-      "completo": true
-    },
-    {
-      "quando": "2026-11-19T10:21:56+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/blog-post_6.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e02_24.html",
-      "temp_href": 1,
-      "ep_href": 2,
-      "temp_titulo": 1,
-      "ep_titulo": 3
-    },
-    {
       "quando": "2026-11-19T10:21:56+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/04/blog-post_6.html",
@@ -4584,6 +4561,27 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp4e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-03T12:08:41+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4944,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-03T12:08:56+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp4e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-03T12:16:56+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp4e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4607,32 +4605,32 @@
       "http_necessario": 1,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 47,
+      "proxy_validados": 38,
       "robo": "series",
-      "quando": "2026-12-02T09:40:24+00:00",
-      "duracao_min": 24.4
+      "quando": "2026-12-03T12:16:56+00:00",
+      "duracao_min": 24.5
     },
     "acumulado": {
-      "requisicoes": 7760,
-      "ok": 4884,
-      "429": 362,
+      "requisicoes": 7846,
+      "ok": 4949,
+      "429": 363,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 362,
+      "falhas_definitivas": 363,
       "html_invalido": 2,
       "serie_inconsistente": 70,
       "conflitos": 4,
-      "proxy_fallback": 362,
+      "proxy_fallback": 363,
       "proxy_hit": 233,
-      "proxmint_listas": 929,
+      "proxmint_listas": 933,
       "link_em_a_href": 1,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 13262,
       "feed_hit": 2,
-      "http_necessario": 921,
+      "http_necessario": 922,
       "playwright_skip": 386,
       "episodios_tp_encontrados": 18528,
-      "proxy_validados": 6878
+      "proxy_validados": 6916
     }
   }
 }
