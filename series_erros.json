@@ -2,49 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-11-19T10:25:53+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e23.html",
-      "temp_titulo": 1,
-      "temp_pagina": 2,
-      "ep": 23
-    },
-    {
-      "quando": "2026-11-19T10:25:53+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e19_1.html",
-      "temp_href": 1,
-      "ep_href": 19,
-      "temp_titulo": 1,
-      "ep_titulo": 20
-    },
-    {
-      "quando": "2026-11-19T10:25:53+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "slug": "que_legal_scooby_doo",
-      "problemas": [
-        "T1: faltam episódios [13]",
-        "T2: faltam episódios [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]"
-      ],
-      "encontrado": {
-        "T1": 25,
-        "T2": 1
-      }
-    },
-    {
-      "quando": "2026-11-19T10:28:52+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-lost.html",
-      "href": "https://viniraveon.blogspot.com/2025/03/inix-tp2e11_31.html",
-      "temp_href": 2,
-      "ep_href": 11,
-      "temp_titulo": 2,
-      "ep_titulo": 10
-    },
-    {
       "quando": "2026-11-19T10:28:52+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/03/inix-lost.html",
@@ -4564,6 +4521,34 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-04T23:41:08+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4944,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-04T23:44:30+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-04T23:44:45+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-04T23:52:43+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4587,32 +4572,32 @@
       "http_necessario": 2,
       "playwright_skip": 1,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 40,
+      "proxy_validados": 42,
       "robo": "series",
-      "quando": "2026-12-04T16:45:39+00:00",
-      "duracao_min": 28.3
+      "quando": "2026-12-04T23:52:43+00:00",
+      "duracao_min": 27.8
     },
     "acumulado": {
-      "requisicoes": 8031,
-      "ok": 5092,
-      "429": 365,
+      "requisicoes": 8130,
+      "ok": 5170,
+      "429": 366,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 365,
+      "falhas_definitivas": 366,
       "html_invalido": 2,
       "serie_inconsistente": 70,
       "conflitos": 4,
-      "proxy_fallback": 365,
+      "proxy_fallback": 366,
       "proxy_hit": 233,
-      "proxmint_listas": 941,
+      "proxmint_listas": 945,
       "link_em_a_href": 1,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 13262,
       "feed_hit": 2,
-      "http_necessario": 925,
-      "playwright_skip": 387,
+      "http_necessario": 927,
+      "playwright_skip": 388,
       "episodios_tp_encontrados": 18528,
-      "proxy_validados": 7003
+      "proxy_validados": 7045
     }
   }
 }
