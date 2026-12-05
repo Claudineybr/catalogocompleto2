@@ -73,7 +73,6 @@ jobs:
 
       - name: Refazer um filme específico (Opcional)
         if: ${{ inputs.refazer_url != '' }}
-        env:
           URL_REFAZER: ${{ inputs.refazer_url }}
         run: |
           python3 - << 'PYX'
@@ -100,12 +99,9 @@ jobs:
         run: |
           python - << 'PYX'
           import os
-          os.environ['PLAYWRIGHT_BROWSERS_PATH'] = '1'
           from playwright.sync_api import sync_playwright
           with sync_playwright() as p:
               p.chromium.launch()
-        env:
-          PLAYWRIGHT_BROWSERS_PATH: '1'
         working-directory: /tmp
 
       - name: Extrair Filmes e Retentar Falhas
@@ -1682,7 +1678,6 @@ jobs:
             inputs.auto_run == true ||
             inputs.auto_run == 'true'
           )
-        env:
           GH_TOKEN: ${{ secrets.PAT_CHAIN }}
           REPO: ${{ github.repository }}
           LOTE_IN: ${{ inputs.lote || '100' }}

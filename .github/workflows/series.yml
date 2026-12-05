@@ -140,13 +140,9 @@ jobs:
         run: |
           python - << 'PYX'
           import os
-          os.environ['PLAYWRIGHT_BROWSERS_PATH'] = '1'
           from playwright.sync_api import sync_playwright
           with sync_playwright() as p:
               p.chromium.launch()
-        env:
-          PLAYWRIGHT_BROWSERS_PATH: '1'
-        working-directory: /tmp
 
       - name: Extrair Series e Retentar Falhas
         env:
