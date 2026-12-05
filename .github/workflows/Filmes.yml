@@ -1664,10 +1664,9 @@ jobs:
           ok=0
           for i in $(seq 1 5); do
             if git push origin HEAD:main; then ok=1; break; fi
-            git pull --rebase
-            git add filmes_feitos.txt filmes_consertados.txt filmes_descartados.txt filmes_erros.json
-            git commit -m "feat: retry $i" || true
-            sleep $((RANDOM % 10 + 5))
+            git pull --rebase || true
+            git add filmes_feitos.txt filmes_consertados.txt filmes_descartados.txt filmes_erros.json || true
+            git commit -m "feat: retry $i" || true            sleep $((RANDOM % 10 + 5))
           done
           if [ "$ok" != "1" ]; then echo "::error::Não consegui dar push depois de 5 tentativas"; exit 1; fi
 
