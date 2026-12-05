@@ -415,7 +415,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           set -euo pipefail
-          git add filmes_fila.txt series_fila.txt
+          git add filmes_fila.txt series_fila.txt || true
 
           if git diff --cached --quiet; then
             echo "Nada novo nas filas."
@@ -426,8 +426,7 @@ jobs:
           for i in $(seq 1 5); do
             if git push origin HEAD:main; then break; fi
             echo "Conflito. Sincronizando..."
-            git pull --rebase origin main
-            git add filmes_fila.txt series_fila.txt
-            git commit -m "chore: retry $i" || true
-            sleep $((RANDOM % 10 + 5))
+            git pull --rebase origin main || true
+            git add filmes_fila.txt series_fila.txt || true
+            git commit -m "chore: retry $i" || true            sleep $((RANDOM % 10 + 5))
           done

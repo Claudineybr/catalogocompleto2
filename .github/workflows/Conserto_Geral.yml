@@ -289,7 +289,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           
           set -euo pipefail
-          git add filmes_feitos.txt series_feitas.txt
+          git add filmes_feitos.txt series_feitas.txt || true
 
           if git diff --cached --quiet; then echo "Nada foi alterado nesta run."; exit 0; fi
           git commit -m "fix: conserto geral de nomes e capas"
@@ -297,8 +297,7 @@ jobs:
           for i in $(seq 1 5); do
             if git push origin HEAD:main; then break; fi
             echo "Conflito detectado. Sincronizando de forma segura..."
-            git pull --rebase origin main
-            git add filmes_feitos.txt series_feitas.txt
-            git commit -m "fix: retry conserto geral $i" || true
-            sleep $((RANDOM % 10 + 5))
+            git pull --rebase origin main || true
+            git add filmes_feitos.txt series_feitas.txt || true
+            git commit -m "fix: retry conserto geral $i" || true            sleep $((RANDOM % 10 + 5))
           done

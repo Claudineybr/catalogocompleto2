@@ -1658,7 +1658,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           set -euo pipefail
-          git add filmes_feitos.txt filmes_consertados.txt filmes_descartados.txt filmes_erros.json
+          git add filmes_feitos.txt filmes_consertados.txt filmes_descartados.txt filmes_erros.json || true
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "feat: filmes (multifilme extraindo titulos dos <a>)"
           ok=0
