@@ -55,7 +55,21 @@ jobs:
       - name: Baixar repositório
         uses: actions/checkout@v5
         with:
-          fetch-depth: 0
+          fetch-depth: 1
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependências Python
+        run: |
+          pip install beautifulsoup4 requests
+
+      - name: Baixar repositório
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
 
       - name: Limpar arquivos de controle (Opcional)
         if: ${{ inputs.reprocessar_tudo == true || inputs.reprocessar_tudo == 'true' }}
@@ -117,10 +131,22 @@ jobs:
           arq.write_text("", encoding="utf-8")
           PYX
 
-      - name: Instalar Python e Playwright
+      - name: Instalar dependências Python
         run: |
-          pip install playwright beautifulsoup4 requests proxmint
+          pip install playwright beautifulsoup4 requests
           playwright install --with-deps chromium
+
+      - name: Configurar Playwright
+        run: |
+          python - << 'PYX'
+          import os
+          os.environ['PLAYWRIGHT_BROWSERS_PATH'] = '1'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              p.chromium.launch()
+        env:
+          PLAYWRIGHT_BROWSERS_PATH: '1'
+        working-directory: /tmp
 
       - name: Extrair Series e Retentar Falhas
         env:
@@ -1921,17 +1947,15 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git reset .github/ 2>/dev/null || true
+          set -euo pipefail
+          git add filmes_feitos.txt series_feitas.txt series_consertadas.txt series_descartados.txt series_erros.json series_inconsistentes.txt
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "feat: series (aceita tp1e01 + Capitulo N + capitulos)"
           ok=0
           for i in $(seq 1 5); do
             if git push origin HEAD:main; then ok=1; break; fi
-            mkdir -p .git/info && echo "revisar.txt merge=union" >> .git/info/attributes
-            git pull origin main --no-rebase -X ours --no-edit
-            git add -A
-            git reset .github/ 2>/dev/null || true
+            git pull --rebase
+            git add filmes_feitos.txt series_feitas.txt series_consertadas.txt series_descartados.txt series_erros.json series_inconsistentes.txt
             git commit -m "feat: retry $i" || true
             sleep $((RANDOM % 10 + 5))
           done

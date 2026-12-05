@@ -26,7 +26,7 @@ jobs:
       - name: Baixar repositório
         uses: actions/checkout@v5
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Instalar dependências
         run: pip install requests
@@ -414,8 +414,8 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -A
-          git reset .github/ 2>/dev/null || true
+          set -euo pipefail
+          git add filmes_fila.txt series_fila.txt
 
           if git diff --cached --quiet; then
             echo "Nada novo nas filas."
@@ -426,9 +426,8 @@ jobs:
           for i in $(seq 1 5); do
             if git push origin HEAD:main; then break; fi
             echo "Conflito. Sincronizando..."
-            git pull origin main --no-rebase -X ours --no-edit
-            git add -A
-            git reset .github/ 2>/dev/null || true
+            git pull --rebase origin main
+            git add filmes_fila.txt series_fila.txt
             git commit -m "chore: retry $i" || true
             sleep $((RANDOM % 10 + 5))
           done

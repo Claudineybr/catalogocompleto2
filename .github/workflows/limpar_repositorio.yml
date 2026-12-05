@@ -1,7 +1,13 @@
 name: LIMPEZA TOTAL (Apagar Tudo)
 
 on:
-  workflow_dispatch: # Só roda quando você clicar no botão manualmente
+  workflow_dispatch:
+    inputs:
+      confirmar:
+        description: 'Digite APAGAR TUDO para confirmar a limpeza'
+        required: true
+        default: ''
+        type: string
 
 permissions:
   contents: write
@@ -15,13 +21,20 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Verificar confirmação
+        run: |
+          if [ "${{ inputs.confirmar }}" != "APAGAR TUDO" ]; then
+            echo "::error:: Confirmação necessária: digite 'APAGAR TUDO'"
+            exit 1
+          fi
+
       - name: Apagar tudo, exceto .github e .git
         run: |
           echo "Iniciando limpeza radical..."
           
           # O comando abaixo varre a pasta raiz (maxdepth 1) e apaga tudo
           # EXCETO a pasta .git (controle do Git) e .github (onde ficam os YAMLs)
-          find . -maxdepth 1 -mindepth 1 ! -name '.git' ! -name '.github' -exec rm -rf {} +
+          find . -maxdepth 1 -mindepth 1 ! -name '.git' ! -name '.github' -exec rm -rf {}+
           
           echo "Limpeza concluída! O que sobrou no repositório foi:"
           ls -la
@@ -33,14 +46,14 @@ jobs:
           
           # O -A é ESSENCIAL para registrar os arquivos que foram DELETADOS
           git add -A
-          
+
           if git diff --cached --quiet; then
             echo "O repositório já está limpo (nada para deletar)."
             exit 0
           fi
           
           git commit -m "chore: LIMPEZA TOTAL - apagando arquivos para reconstruir o catalogo"
-          
+
           # Loop para garantir que o Push vai passar
           for i in $(seq 1 5); do
             echo "== Push tentativa $i/5 =="
@@ -48,11 +61,11 @@ jobs:
               echo "[SUCESSO] Limpeza concluida e enviada para o GitHub!"
               exit 0
             fi
-            
+
             echo "[FALHA] Push falhou. Sincronizando..."
             git pull --rebase origin main --autostash || git pull origin main --no-rebase -X ours --no-edit
             sleep $((RANDOM % 5 + 3))
           done
-          
+
           echo "[FALHA] Falha apos 5 tentativas"
           exit 1
