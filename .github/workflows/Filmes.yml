@@ -73,6 +73,7 @@ jobs:
 
       - name: Refazer um filme específico (Opcional)
         if: ${{ inputs.refazer_url != '' }}
+        env:
           URL_REFAZER: ${{ inputs.refazer_url }}
         run: |
           python3 - << 'PYX'
