@@ -1944,14 +1944,14 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           set -euo pipefail
-          git add filmes_feitos.txt series_feitas.txt series_consertadas.txt series_descartados.txt series_erros.json series_inconsistentes.txt || true
+          git add -A -- .
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "feat: series (aceita tp1e01 + Capitulo N + capitulos)"
           ok=0
           for i in $(seq 1 5); do
             if git push origin HEAD:main; then ok=1; break; fi
             git pull --rebase || true
-            git add filmes_feitos.txt series_feitas.txt series_consertadas.txt series_descartados.txt series_erros.json series_inconsistentes.txt || true
+            git add -A -- .
             git commit -m "feat: retry $i" || true
             sleep $((RANDOM % 10 + 5))
           done
