@@ -520,55 +520,325 @@
         "T5": 16,
         "T6": 18
       }
+    },
+    {
+      "quando": "2026-12-06T18:36:28+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4944,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-06T18:37:16+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/02/inix-o-cuco-de-cristal-2025.html",
+      "href": "https://viniraveon.blogspot.com/2026/02/inix-o-cuco-de-cristal-tp1e01_9.html",
+      "temp_href": 1,
+      "ep_href": 1,
+      "temp_titulo": 1,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-06T18:40:47+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-06T18:45:10+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-06T18:45:10+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/01/inix-suits-homens-de-terno-2011.html",
+      "href": "https://marcosx7.blogspot.com/2026/01/inix-suits-tp8e06.html",
+      "temp_href": 8,
+      "ep_href": 6,
+      "temp_titulo": 8,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-06T18:45:10+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2026/01/inix-suits-homens-de-terno-2011.html",
+      "slug": "suits_homens_de_terno",
+      "problemas": [
+        "T8E8 aparece 2x com URLs diferentes",
+        "T8: faltam episódios [6]"
+      ],
+      "encontrado": {
+        "T1": 12,
+        "T2": 16,
+        "T3": 16,
+        "T4": 16,
+        "T5": 16,
+        "T6": 16,
+        "T7": 16,
+        "T8": 16,
+        "T9": 10
+      }
+    },
+    {
+      "quando": "2026-12-06T18:46:38+00:00",
+      "tipo": "titulo_temporada_vence",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
+      "href": "https://marcosx7.blogspot.com/2025/12/inix-percy-jackson-e-os-olimpianos_26.html",
+      "temp_titulo": 1,
+      "temp_pagina": 2,
+      "ep": 4
+    },
+    {
+      "quando": "2026-12-06T18:46:38+00:00",
+      "tipo": "titulo_temporada_vence",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
+      "href": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_6.html",
+      "temp_titulo": 2,
+      "temp_pagina": 1,
+      "ep": 5
+    },
+    {
+      "quando": "2026-12-06T18:46:38+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
+      "slug": "percy_jackson_e_os_olimpianos",
+      "problemas": [
+        "T1E4 aparece 2x com URLs diferentes",
+        "T2E5 aparece 2x com URLs diferentes",
+        "T2: faltam episódios [4]"
+      ],
+      "encontrado": {
+        "T1": 9,
+        "T2": 5
+      }
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e01.html",
+      "temp_href": 1,
+      "ep_href": 1,
+      "temp_titulo": 4,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "titulo_temporada_vence",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e01.html",
+      "temp_titulo": 4,
+      "temp_pagina": 1,
+      "ep": 1
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e02.html",
+      "temp_href": 1,
+      "ep_href": 2,
+      "temp_titulo": 4,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e03.html",
+      "temp_href": 1,
+      "ep_href": 3,
+      "temp_titulo": 4,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e04.html",
+      "temp_href": 1,
+      "ep_href": 4,
+      "temp_titulo": 4,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e05.html",
+      "temp_href": 1,
+      "ep_href": 5,
+      "temp_titulo": 4,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e06.html",
+      "temp_href": 1,
+      "ep_href": 6,
+      "temp_titulo": 4,
+      "ep_titulo": 6
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e07.html",
+      "temp_href": 1,
+      "ep_href": 7,
+      "temp_titulo": 4,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e08.html",
+      "temp_href": 1,
+      "ep_href": 8,
+      "temp_titulo": 4,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e09.html",
+      "temp_href": 1,
+      "ep_href": 9,
+      "temp_titulo": 4,
+      "ep_titulo": 9
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e10.html",
+      "temp_href": 1,
+      "ep_href": 10,
+      "temp_titulo": 4,
+      "ep_titulo": 10
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e11.html",
+      "temp_href": 1,
+      "ep_href": 11,
+      "temp_titulo": 4,
+      "ep_titulo": 11
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e12.html",
+      "temp_href": 1,
+      "ep_href": 12,
+      "temp_titulo": 4,
+      "ep_titulo": 12
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-orange-is-new-black-tp1e13.html",
+      "temp_href": 1,
+      "ep_href": 13,
+      "temp_titulo": 4,
+      "ep_titulo": 13
+    },
+    {
+      "quando": "2026-12-06T18:50:21+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-orange-is-new-black-2013.html",
+      "slug": "orange_is_the_new_black",
+      "problemas": [
+        "temporadas [1] existem em disco mas não foram achadas na página"
+      ],
+      "encontrado": {
+        "T4": 13
+      }
+    },
+    {
+      "quando": "2026-12-06T18:51:59+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/11/inix-robin-hood-2025.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-robin-hood-tp1e05.html",
+      "temp_href": 1,
+      "ep_href": 5,
+      "temp_titulo": 1,
+      "ep_titulo": 6
+    },
+    {
+      "quando": "2026-12-06T18:52:48+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T19:00:28+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 114,
-      "ok": 106,
-      "429": 2,
+      "requisicoes": 115,
+      "ok": 96,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
-      "serie_inconsistente": 2,
+      "serie_inconsistente": 3,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 2,
-      "proxmint_listas": 6,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 3,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 850,
+      "skip_perfeito": 416,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 2,
-      "episodios_tp_encontrados": 876,
-      "proxy_validados": 25,
+      "http_necessario": 3,
+      "playwright_skip": 1,
+      "episodios_tp_encontrados": 358,
+      "proxy_validados": 18,
       "robo": "series",
-      "quando": "2026-12-06T18:18:58+00:00",
-      "duracao_min": 37.9
+      "quando": "2026-12-06T19:00:28+00:00",
+      "duracao_min": 40.0
     },
     "acumulado": {
-      "requisicoes": 340,
-      "ok": 308,
-      "429": 5,
+      "requisicoes": 455,
+      "ok": 404,
+      "429": 6,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 5,
+      "falhas_definitivas": 6,
       "html_invalido": 0,
-      "serie_inconsistente": 2,
+      "serie_inconsistente": 5,
       "conflitos": 0,
-      "proxy_fallback": 5,
+      "proxy_fallback": 6,
       "proxy_hit": 4,
-      "proxmint_listas": 15,
+      "proxmint_listas": 18,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 1614,
+      "skip_perfeito": 2030,
       "feed_hit": 0,
-      "http_necessario": 5,
-      "playwright_skip": 2,
-      "episodios_tp_encontrados": 1761,
-      "proxy_validados": 90
+      "http_necessario": 8,
+      "playwright_skip": 3,
+      "episodios_tp_encontrados": 2119,
+      "proxy_validados": 108
     }
   }
 }
