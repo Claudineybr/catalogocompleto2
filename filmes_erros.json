@@ -320,55 +320,87 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T21:38:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-nossos-tempos-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T21:41:01+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-quebrando-regras-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T21:42:16+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-zoe-minha-amiga-morta-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T21:43:46+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-viagem-de-formatura-mallorca-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
       "requisicoes": 51,
       "ok": 44,
-      "429": 3,
+      "429": 4,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 3,
+      "falhas_definitivas": 4,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 3,
-      "proxy_hit": 3,
-      "pausas_evitadas": 98,
-      "http_realizados": 1,
+      "proxy_fallback": 4,
+      "proxy_hit": 4,
+      "pausas_evitadas": 99,
+      "http_realizados": 0,
       "playwright_skip": 12,
-      "proxmint_listas": 5,
+      "proxmint_listas": 8,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 16,
+      "proxy_validados": 41,
       "robo": "filmes",
-      "quando": "2026-12-06T21:28:37+00:00",
-      "duracao_min": 16.4
+      "quando": "2026-12-06T21:46:07+00:00",
+      "duracao_min": 16.1
     },
     "acumulado": {
-      "requisicoes": 1160,
-      "ok": 1076,
-      "429": 40,
+      "requisicoes": 1211,
+      "ok": 1120,
+      "429": 44,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 40,
+      "falhas_definitivas": 44,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 40,
-      "proxy_hit": 40,
-      "pausas_evitadas": 2942,
+      "proxy_fallback": 44,
+      "proxy_hit": 44,
+      "pausas_evitadas": 3041,
       "http_realizados": 28,
-      "playwright_skip": 112,
-      "proxmint_listas": 74,
+      "playwright_skip": 124,
+      "proxmint_listas": 82,
       "link_em_a_href": 15,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 2,
       "multifilme_arquivos": 0,
-      "proxy_validados": 322
+      "proxy_validados": 363
     }
   }
 }
