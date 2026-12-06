@@ -299,5 +299,6 @@ jobs:
             echo "Conflito detectado. Sincronizando de forma segura..."
             git pull --rebase origin main || true
             git add filmes_feitos.txt series_feitas.txt || true
-            git commit -m "fix: retry conserto geral $i" || true            sleep $((RANDOM % 10 + 5))
+            git commit -m "fix: retry conserto geral $i" || true
+            sleep $((RANDOM % 10 + 5))
           done

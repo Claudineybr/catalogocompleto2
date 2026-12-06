@@ -428,5 +428,6 @@ jobs:
             echo "Conflito. Sincronizando..."
             git pull --rebase origin main || true
             git add filmes_fila.txt series_fila.txt || true
-            git commit -m "chore: retry $i" || true            sleep $((RANDOM % 10 + 5))
+            git commit -m "chore: retry $i" || true
+            sleep $((RANDOM % 10 + 5))
           done
