@@ -8,6 +8,14 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T16:38:15+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-um-sonho-de-natal-2024.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
@@ -23,40 +31,40 @@
       "conflitos": 0,
       "proxy_fallback": 1,
       "proxy_hit": 1,
-      "pausas_evitadas": 99,
-      "http_realizados": 0,
+      "pausas_evitadas": 98,
+      "http_realizados": 1,
       "playwright_skip": 1,
       "proxmint_listas": 3,
-      "link_em_a_href": 1,
+      "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 19,
+      "proxy_validados": 14,
       "robo": "filmes",
-      "quando": "2026-12-06T16:29:03+00:00",
-      "duracao_min": 8.8
+      "quando": "2026-12-06T16:39:11+00:00",
+      "duracao_min": 9.0
     },
     "acumulado": {
-      "requisicoes": 232,
-      "ok": 231,
-      "429": 1,
+      "requisicoes": 266,
+      "ok": 264,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 1,
-      "pausas_evitadas": 691,
-      "http_realizados": 2,
-      "playwright_skip": 6,
-      "proxmint_listas": 3,
+      "proxy_fallback": 2,
+      "proxy_hit": 2,
+      "pausas_evitadas": 789,
+      "http_realizados": 3,
+      "playwright_skip": 7,
+      "proxmint_listas": 6,
       "link_em_a_href": 3,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 19
+      "proxy_validados": 33
     }
   }
 }
