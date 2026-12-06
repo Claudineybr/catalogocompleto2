@@ -40,11 +40,35 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T17:12:09+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-um-sonho-de-natal-2024.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T17:19:07+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/03/inix-song-sung-blue-um-sonho-dois-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-06T17:20:06+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/02/inix-coisa-1985.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 41,
+      "requisicoes": 52,
       "ok": 37,
       "429": 3,
       "5xx": 0,
@@ -55,40 +79,40 @@
       "conflitos": 0,
       "proxy_fallback": 3,
       "proxy_hit": 3,
-      "pausas_evitadas": 96,
-      "http_realizados": 3,
+      "pausas_evitadas": 99,
+      "http_realizados": 0,
       "playwright_skip": 5,
-      "proxmint_listas": 5,
+      "proxmint_listas": 7,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 18,
+      "proxy_validados": 24,
       "robo": "filmes",
-      "quando": "2026-12-06T17:02:41+00:00",
-      "duracao_min": 12.0
+      "quando": "2026-12-06T17:20:38+00:00",
+      "duracao_min": 16.6
     },
     "acumulado": {
-      "requisicoes": 341,
-      "ok": 335,
-      "429": 5,
+      "requisicoes": 393,
+      "ok": 372,
+      "429": 8,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 5,
+      "falhas_definitivas": 8,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 5,
-      "proxy_hit": 5,
-      "pausas_evitadas": 983,
+      "proxy_fallback": 8,
+      "proxy_hit": 8,
+      "pausas_evitadas": 1082,
       "http_realizados": 7,
-      "playwright_skip": 14,
-      "proxmint_listas": 11,
+      "playwright_skip": 19,
+      "proxmint_listas": 18,
       "link_em_a_href": 3,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 51
+      "proxy_validados": 75
     }
   }
 }
