@@ -1679,6 +1679,7 @@ jobs:
             inputs.auto_run == true ||
             inputs.auto_run == 'true'
           )
+        env:
           GH_TOKEN: ${{ secrets.PAT_CHAIN }}
           REPO: ${{ github.repository }}
           LOTE_IN: ${{ inputs.lote || '100' }}
