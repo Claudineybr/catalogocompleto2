@@ -5,7 +5,7 @@
     "nome_json": "Big Bang: A Teoria - T5E1 – Análise do Reflexo do Skank - 🍿Clau",
     "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
     "capa": "https://image.tmdb.org/t/p/original/zx5DJbzqhQFATMnQP763LBhsL8H.jpg",
-    "tentativas": 2
+    "tentativas": 3
   },
   {
     "arquivo": "armazem_13_t04ep20.html",
@@ -13,7 +13,7 @@
     "nome_json": "Armazém 13 - T4E20 – Episódio 20 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2026/03/inix-armazem-13-tp4ep20.html",
     "capa": "https://image.tmdb.org/t/p/original/veIu3hM6z5luuT87yu6h8pA9ppE.jpg",
-    "tentativas": 2
+    "tentativas": 3
   },
   {
     "arquivo": "os_abandonados_t01ep07.html",
@@ -589,6 +589,14 @@
     "nome_json": "Bob Esponja Calça Quadrada - T3E13 – O Amigo Invisível / Pat Morador de Rua - 🍿Clau",
     "url": "https://viniseries3.blogspot.com/2025/04/inix-tp3e13.html",
     "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhm3LyraZyeD4_N-wFbzgql9rbx_SCyAJ7CEyllVMitHJB2NxgfCEdr-jjWV5SPyhKLXwsvfvmYuik37sgTNrBKvkwD8lT92Q_rj11mA9iLa-PuuKP3iMHNvzc-s4YXtRp2gnnDhLad_03pQUx661HoFi007dP2G2zG0wdH9UBeTDpeK0jueD87MMFXoPQ/s320/doThxij6TrpQmRdIZda8SjVcH5C.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "game_of_thrones_got_t02ep06.html",
+    "stem": "game_of_thrones_got_t02ep06",
+    "nome_json": "Game of Thrones (GOT) - T2E6 – Os Velhos Deuses e os Novos - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e06_23.html",
+    "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHWtW01TaBbNQEFZe-pWHGbCNX5xmroEgoptqlP6TmsD14mFeWiL-7G_N7w-ZMS6rcqJY-nN6aUkbi3n3iYAUxUxWZGBlBP65mMLA8TutgKqTLpqlr3NZ8Jv9DPyr6xeMzR_HWe_ziOGUC80HWA3nFzyj7tVr_bhbMkdeJ2OrXbwWDgJQVg2JT2J-AX7A/s320/nwFFvIpBpW3SNrAA4zmOv9gsIa1.jpg",
     "tentativas": 1
   }
 ]
