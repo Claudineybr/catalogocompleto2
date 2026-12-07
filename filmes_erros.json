@@ -560,54 +560,127 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:32:46+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/duologia-o-auto-da-compadecida.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:34:48+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/colega-monster-high.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:37:04+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/colecao-tinker-bell.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:38:23+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/duologia-homem-formiga.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:41:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/saga-mad-max.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:42:15+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/quadrilogia-thor.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:43:46+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/a-serie-velozes-e-furiosos.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:45:53+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-hora-do-espanto-2-2013.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-07T00:49:52+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-o-filho-do-batman-2014.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 38,
-      "ok": 38,
-      "429": 0,
+      "requisicoes": 74,
+      "ok": 51,
+      "429": 9,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 0,
+      "falhas_definitivas": 9,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 0,
-      "proxy_hit": 0,
-      "pausas_evitadas": 98,
-      "http_realizados": 1,
-      "playwright_skip": 5,
-      "proxmint_listas": 0,
-      "link_em_a_href": 3,
-      "link_convertido_w2embed": 3,
-      "multifilme_paginas": 0,
+      "proxy_fallback": 9,
+      "proxy_hit": 9,
+      "pausas_evitadas": 85,
+      "http_realizados": 14,
+      "playwright_skip": 8,
+      "proxmint_listas": 15,
+      "link_em_a_href": 4,
+      "link_convertido_w2embed": 124,
+      "multifilme_paginas": 11,
       "multifilme_arquivos": 0,
+      "proxy_validados": 58,
       "robo": "filmes",
-      "quando": "2026-12-07T00:23:40+00:00",
-      "duracao_min": 10.3
+      "quando": "2026-12-07T00:54:22+00:00",
+      "duracao_min": 29.6
     },
     "acumulado": {
-      "requisicoes": 1692,
-      "ok": 1552,
-      "429": 70,
+      "requisicoes": 1766,
+      "ok": 1603,
+      "429": 79,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 70,
+      "falhas_definitivas": 79,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 70,
-      "proxy_hit": 70,
-      "pausas_evitadas": 4116,
-      "http_realizados": 42,
-      "playwright_skip": 202,
-      "proxmint_listas": 132,
-      "link_em_a_href": 19,
-      "link_convertido_w2embed": 3,
-      "multifilme_paginas": 2,
+      "proxy_fallback": 79,
+      "proxy_hit": 79,
+      "pausas_evitadas": 4201,
+      "http_realizados": 56,
+      "playwright_skip": 210,
+      "proxmint_listas": 147,
+      "link_em_a_href": 23,
+      "link_convertido_w2embed": 127,
+      "multifilme_paginas": 13,
       "multifilme_arquivos": 0,
-      "proxy_validados": 588
+      "proxy_validados": 646
     }
   }
 }
