@@ -5,56 +5,6 @@
       "quando": "2026-12-07T00:22:20+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e03_5.html",
-      "temp_href": 4,
-      "ep_href": 3,
-      "temp_titulo": 4,
-      "ep_titulo": 7
-    },
-    {
-      "quando": "2026-12-07T00:22:20+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e04_5.html",
-      "temp_href": 4,
-      "ep_href": 4,
-      "temp_titulo": 4,
-      "ep_titulo": 8
-    },
-    {
-      "quando": "2026-12-07T00:22:20+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e05_5.html",
-      "temp_href": 4,
-      "ep_href": 5,
-      "temp_titulo": 5,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-07T00:22:20+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e06_5.html",
-      "temp_href": 4,
-      "ep_href": 6,
-      "temp_titulo": 5,
-      "ep_titulo": 2
-    },
-    {
-      "quando": "2026-12-07T00:22:20+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e07_5.html",
-      "temp_href": 4,
-      "ep_href": 7,
-      "temp_titulo": 5,
-      "ep_titulo": 3
-    },
-    {
-      "quando": "2026-12-07T00:22:20+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
       "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e08_5.html",
       "temp_href": 4,
       "ep_href": 8,
@@ -4490,55 +4440,91 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-09T21:54:11+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-09T21:54:27+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e10.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-09T21:59:47+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-09T22:00:02+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep05_2.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-09T22:04:59+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep05_2.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 92,
-      "ok": 81,
-      "429": 2,
+      "requisicoes": 99,
+      "ok": 79,
+      "429": 6,
       "5xx": 0,
-      "retries": 0,
+      "retries": 4,
       "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
       "proxy_fallback": 2,
       "proxy_hit": 1,
-      "proxmint_listas": 4,
+      "proxmint_listas": 6,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 3,
+      "http_necessario": 2,
+      "playwright_skip": 1,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 9,
+      "proxy_validados": 35,
       "robo": "series",
-      "quando": "2026-12-09T06:27:41+00:00",
-      "duracao_min": 25.5
+      "quando": "2026-12-09T22:04:59+00:00",
+      "duracao_min": 36.3
     },
     "acumulado": {
-      "requisicoes": 3667,
-      "ok": 2712,
-      "429": 122,
+      "requisicoes": 3766,
+      "ok": 2791,
+      "429": 128,
       "5xx": 0,
-      "retries": 0,
-      "falhas_definitivas": 122,
+      "retries": 4,
+      "falhas_definitivas": 124,
       "html_invalido": 2,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 122,
-      "proxy_hit": 66,
-      "proxmint_listas": 276,
+      "proxy_fallback": 124,
+      "proxy_hit": 67,
+      "proxmint_listas": 282,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 261,
-      "playwright_skip": 162,
+      "http_necessario": 263,
+      "playwright_skip": 163,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1093
+      "proxy_validados": 1128
     }
   }
 }
