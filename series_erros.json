@@ -2,30 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T00:22:20+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e08_5.html",
-      "temp_href": 4,
-      "ep_href": 8,
-      "temp_titulo": 5,
-      "ep_titulo": 4
-    },
-    {
-      "quando": "2026-12-07T00:23:30+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-07T00:31:34+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
-      "serie": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html"
-    },
-    {
       "quando": "2026-12-07T00:31:34+00:00",
       "tipo": "rate_limit",
       "url": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html",
@@ -4476,55 +4452,76 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep05_2.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-10T10:04:17+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-10T10:05:20+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-10T10:07:53+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep08.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 99,
-      "ok": 79,
-      "429": 6,
+      "requisicoes": 52,
+      "ok": 46,
+      "429": 1,
       "5xx": 0,
-      "retries": 4,
-      "falhas_definitivas": 2,
+      "retries": 0,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 1,
-      "proxmint_listas": 6,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 3,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 2,
-      "playwright_skip": 1,
+      "http_necessario": 3,
+      "playwright_skip": 2,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 35,
+      "proxy_validados": 5,
       "robo": "series",
-      "quando": "2026-12-09T22:04:59+00:00",
-      "duracao_min": 36.3
+      "quando": "2026-12-10T10:07:53+00:00",
+      "duracao_min": 14.5
     },
     "acumulado": {
-      "requisicoes": 3766,
-      "ok": 2791,
-      "429": 128,
+      "requisicoes": 3818,
+      "ok": 2837,
+      "429": 129,
       "5xx": 0,
       "retries": 4,
-      "falhas_definitivas": 124,
+      "falhas_definitivas": 125,
       "html_invalido": 2,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 124,
+      "proxy_fallback": 125,
       "proxy_hit": 67,
-      "proxmint_listas": 282,
+      "proxmint_listas": 285,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 263,
-      "playwright_skip": 163,
+      "http_necessario": 266,
+      "playwright_skip": 165,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1128
+      "proxy_validados": 1133
     }
   }
 }
