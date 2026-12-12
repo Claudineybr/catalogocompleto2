@@ -2,40 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T01:09:34+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://marcosx7.blogspot.com",
-      "posts": 1653,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-07T01:09:49+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-07T01:18:23+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
-      "serie": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html"
-    },
-    {
-      "quando": "2026-12-07T01:18:23+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-era-uma-vezonce-upon-time-2011.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-07T01:25:12+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://vini7xgseries2.blogspot.com",
-      "posts": 2443,
-      "completo": true
-    },
-    {
       "quando": "2026-12-07T01:25:12+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/05/inix-walking-dead-2010.html",
@@ -4455,55 +4421,90 @@
       "url": "https://viniseriesonline.blogspot.com",
       "posts": 879,
       "completo": true
+    },
+    {
+      "quando": "2026-12-12T10:24:08+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-12T10:33:24+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-12T10:37:45+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-12T10:42:59+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-12T10:46:15+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 180,
-      "ok": 177,
-      "429": 2,
+      "requisicoes": 115,
+      "ok": 107,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
-      "html_invalido": 2,
+      "falhas_definitivas": 1,
+      "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 2,
-      "proxmint_listas": 4,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 3,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 68,
-      "playwright_skip": 66,
+      "http_necessario": 22,
+      "playwright_skip": 21,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 13,
+      "proxy_validados": 7,
       "robo": "series",
-      "quando": "2026-12-11T19:59:57+00:00",
-      "duracao_min": 54.8
+      "quando": "2026-12-12T10:46:15+00:00",
+      "duracao_min": 33.0
     },
     "acumulado": {
-      "requisicoes": 4110,
-      "ok": 3115,
-      "429": 132,
+      "requisicoes": 4225,
+      "ok": 3222,
+      "429": 133,
       "5xx": 0,
       "retries": 4,
-      "falhas_definitivas": 128,
+      "falhas_definitivas": 129,
       "html_invalido": 4,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 128,
+      "proxy_fallback": 129,
       "proxy_hit": 69,
-      "proxmint_listas": 292,
+      "proxmint_listas": 295,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 350,
-      "playwright_skip": 246,
+      "http_necessario": 372,
+      "playwright_skip": 267,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1156
+      "proxy_validados": 1163
     }
   }
 }
