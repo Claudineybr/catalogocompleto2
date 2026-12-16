@@ -2,46 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T01:52:30+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/05/inix-com-carinho-kitty.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp1e11.html",
-      "temp_href": 1,
-      "ep_href": 11,
-      "temp_titulo": 2,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-07T01:52:53+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/05/inix-meu-demonio-favorito.html",
-      "href": "https://viniraveon.blogspot.com/2025/05/inix-tp1e09_38.html",
-      "temp_href": 1,
-      "ep_href": 9,
-      "temp_titulo": 1,
-      "ep_titulo": 10
-    },
-    {
-      "quando": "2026-12-07T01:52:53+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/05/inix-meu-demonio-favorito.html",
-      "slug": "meu_demonio_favorito",
-      "problemas": [
-        "T1: faltam episódios [5]"
-      ],
-      "encontrado": {
-        "T1": 15
-      }
-    },
-    {
-      "quando": "2026-12-07T01:53:42+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-07T01:59:28+00:00",
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
@@ -4369,12 +4329,40 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-16T20:26:44+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-16T20:36:01+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-16T20:37:29+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp02e22.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-16T20:45:04+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp02e22.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 93,
-      "ok": 86,
+      "requisicoes": 102,
+      "ok": 83,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -4389,35 +4377,35 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 9,
-      "playwright_skip": 8,
+      "http_necessario": 6,
+      "playwright_skip": 5,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 6,
+      "proxy_validados": 18,
       "robo": "series",
-      "quando": "2026-12-16T11:06:23+00:00",
-      "duracao_min": 25.5
+      "quando": "2026-12-16T20:45:04+00:00",
+      "duracao_min": 29.2
     },
     "acumulado": {
-      "requisicoes": 4891,
-      "ok": 3813,
-      "429": 142,
+      "requisicoes": 4993,
+      "ok": 3896,
+      "429": 143,
       "5xx": 0,
       "retries": 4,
-      "falhas_definitivas": 138,
+      "falhas_definitivas": 139,
       "html_invalido": 6,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 138,
+      "proxy_fallback": 139,
       "proxy_hit": 73,
-      "proxmint_listas": 318,
+      "proxmint_listas": 321,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 469,
-      "playwright_skip": 357,
+      "http_necessario": 475,
+      "playwright_skip": 362,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1254
+      "proxy_validados": 1272
     }
   }
 }
