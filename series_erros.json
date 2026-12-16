@@ -2,54 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T01:51:24+00:00",
-      "tipo": "titulo_vs_cabecalho",
-      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
-      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e05_28.html",
-      "temp_titulo": 3,
-      "ep_titulo": 5,
-      "temp_cab": 2,
-      "ep_texto": 5
-    },
-    {
-      "quando": "2026-12-07T01:51:24+00:00",
-      "tipo": "titulo_vs_cabecalho",
-      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
-      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e06_28.html",
-      "temp_titulo": 3,
-      "ep_titulo": 6,
-      "temp_cab": 2,
-      "ep_texto": 6
-    },
-    {
-      "quando": "2026-12-07T01:51:24+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
-      "slug": "round_6",
-      "problemas": [
-        "T2E2 aparece 2x com URLs diferentes",
-        "T2E3 aparece 2x com URLs diferentes",
-        "T2E4 aparece 2x com URLs diferentes",
-        "T2E5 aparece 2x com URLs diferentes",
-        "T2E6 aparece 2x com URLs diferentes"
-      ],
-      "encontrado": {
-        "T1": 9,
-        "T2": 12,
-        "T3": 1
-      }
-    },
-    {
-      "quando": "2026-12-07T01:51:46+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/05/inix-alquimia-das-almas.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp1e16_14.html",
-      "temp_href": 1,
-      "ep_href": 16,
-      "temp_titulo": 1,
-      "ep_titulo": 17
-    },
-    {
       "quando": "2026-12-07T01:52:30+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/05/inix-com-carinho-kitty.html",
@@ -4389,22 +4341,50 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-16T10:51:43+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-16T11:01:18+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-16T11:03:29+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-16T11:06:23+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 106,
+      "requisicoes": 93,
       "ok": 86,
-      "429": 3,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 3,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 3,
-      "proxy_hit": 2,
-      "proxmint_listas": 7,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 3,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4412,32 +4392,32 @@
       "http_necessario": 9,
       "playwright_skip": 8,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 23,
+      "proxy_validados": 6,
       "robo": "series",
-      "quando": "2026-12-16T00:06:38+00:00",
-      "duracao_min": 32.0
+      "quando": "2026-12-16T11:06:23+00:00",
+      "duracao_min": 25.5
     },
     "acumulado": {
-      "requisicoes": 4798,
-      "ok": 3727,
-      "429": 141,
+      "requisicoes": 4891,
+      "ok": 3813,
+      "429": 142,
       "5xx": 0,
       "retries": 4,
-      "falhas_definitivas": 137,
+      "falhas_definitivas": 138,
       "html_invalido": 6,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 137,
+      "proxy_fallback": 138,
       "proxy_hit": 73,
-      "proxmint_listas": 315,
+      "proxmint_listas": 318,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 460,
-      "playwright_skip": 349,
+      "http_necessario": 469,
+      "playwright_skip": 357,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1248
+      "proxy_validados": 1254
     }
   }
 }
