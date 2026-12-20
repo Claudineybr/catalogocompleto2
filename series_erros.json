@@ -2,54 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T04:13:32+00:00",
-      "tipo": "titulo_vs_cabecalho",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-diarios-do-vampiro-2009.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp5e22.html",
-      "temp_titulo": 8,
-      "ep_titulo": 16,
-      "temp_cab": 5,
-      "ep_texto": 22
-    },
-    {
-      "quando": "2026-12-07T04:13:32+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-diarios-do-vampiro-2009.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp6e01.html",
-      "temp_href": 6,
-      "ep_href": 1,
-      "temp_titulo": 6,
-      "ep_titulo": 17
-    },
-    {
-      "quando": "2026-12-07T04:13:32+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-diarios-do-vampiro-2009.html",
-      "slug": "diarios_de_um_vampiro",
-      "problemas": [
-        "T6E17 aparece 2x com URLs diferentes",
-        "T6: faltam episódios [1]"
-      ],
-      "encontrado": {
-        "T1": 22,
-        "T2": 22,
-        "T3": 22,
-        "T4": 23,
-        "T5": 22,
-        "T6": 22,
-        "T7": 22,
-        "T8": 17
-      }
-    },
-    {
-      "quando": "2026-12-07T04:14:46+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-07T04:22:11+00:00",
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
@@ -4192,22 +4144,49 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-20T19:35:48+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-20T19:40:09+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-20T19:40:24+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T19:41:00+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 51,
+      "requisicoes": 52,
       "ok": 51,
-      "429": 0,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 0,
+      "falhas_definitivas": 1,
       "html_invalido": 2,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 0,
-      "proxy_hit": 0,
-      "proxmint_listas": 0,
+      "proxy_fallback": 1,
+      "proxy_hit": 1,
+      "proxmint_listas": 3,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4215,31 +4194,32 @@
       "http_necessario": 2,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
+      "proxy_validados": 13,
       "robo": "series",
-      "quando": "2026-12-20T15:36:48+00:00",
-      "duracao_min": 13.1
+      "quando": "2026-12-20T19:41:00+00:00",
+      "duracao_min": 13.9
     },
     "acumulado": {
-      "requisicoes": 6307,
-      "ok": 5167,
-      "429": 159,
+      "requisicoes": 6359,
+      "ok": 5218,
+      "429": 160,
       "5xx": 0,
       "retries": 6,
-      "falhas_definitivas": 153,
-      "html_invalido": 42,
+      "falhas_definitivas": 154,
+      "html_invalido": 44,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 153,
-      "proxy_hit": 86,
-      "proxmint_listas": 355,
+      "proxy_fallback": 154,
+      "proxy_hit": 87,
+      "proxmint_listas": 358,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 631,
+      "http_necessario": 633,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1455
+      "proxy_validados": 1468
     }
   }
 }
