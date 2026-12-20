@@ -2,36 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T04:22:11+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
-      "retentativa": true
-    },
-    {
-      "quando": "2026-12-07T04:34:42+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://marcosx7.blogspot.com",
-      "posts": 1653,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-07T04:43:18+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4944,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-07T04:43:18+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_55.html",
-      "temp_href": 1,
-      "ep_href": 1,
-      "temp_titulo": 1,
-      "ep_titulo": 2
-    },
-    {
       "quando": "2026-12-07T04:47:33+00:00",
       "tipo": "feed_dominio",
       "url": "https://vini7xgseries2.blogspot.com",
@@ -4171,6 +4141,33 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-20T22:47:40+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-20T22:52:04+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-20T22:52:19+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-20T22:52:49+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
@@ -4194,32 +4191,32 @@
       "http_necessario": 2,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 13,
+      "proxy_validados": 15,
       "robo": "series",
-      "quando": "2026-12-20T19:41:00+00:00",
+      "quando": "2026-12-20T22:52:49+00:00",
       "duracao_min": 13.9
     },
     "acumulado": {
-      "requisicoes": 6359,
-      "ok": 5218,
-      "429": 160,
+      "requisicoes": 6411,
+      "ok": 5269,
+      "429": 161,
       "5xx": 0,
       "retries": 6,
-      "falhas_definitivas": 154,
-      "html_invalido": 44,
+      "falhas_definitivas": 155,
+      "html_invalido": 46,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 154,
-      "proxy_hit": 87,
-      "proxmint_listas": 358,
+      "proxy_fallback": 155,
+      "proxy_hit": 88,
+      "proxmint_listas": 361,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 633,
+      "http_necessario": 635,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1468
+      "proxy_validados": 1483
     }
   }
 }
