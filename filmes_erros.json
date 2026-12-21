@@ -788,11 +788,11 @@
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 39,
+      "requisicoes": 32,
       "ok": 32,
-      "429": 7,
+      "429": 0,
       "5xx": 0,
-      "retries": 7,
+      "retries": 0,
       "falhas_definitivas": 0,
       "html_invalido": 0,
       "serie_inconsistente": 0,
@@ -808,12 +808,12 @@
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-21T10:10:19+00:00",
-      "duracao_min": 22.7
+      "quando": "2026-12-21T19:58:38+00:00",
+      "duracao_min": 7.8
     },
     "acumulado": {
-      "requisicoes": 3155,
-      "ok": 2946,
+      "requisicoes": 3187,
+      "ok": 2978,
       "429": 105,
       "5xx": 0,
       "retries": 7,
