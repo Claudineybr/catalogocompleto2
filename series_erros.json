@@ -2,33 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T04:49:33+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniseries3.blogspot.com",
-      "posts": 1187,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-07T04:49:48+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-07T04:54:43+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
-      "serie": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html"
-    },
-    {
-      "quando": "2026-12-07T04:54:43+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/04/star-contra-as-forcas-do-mal.html",
-      "seguidos": 1
-    },
-    {
       "quando": "2026-12-07T04:56:35+00:00",
       "tipo": "titulo_vs_cabecalho",
       "url": "https://www.vini7xgrave.site/2025/04/inix-prison-break-em-busca-da-verdade.html",
@@ -4160,22 +4133,49 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-21T08:19:17+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-21T08:23:42+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-21T08:23:57+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-21T08:26:44+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 51,
+      "requisicoes": 57,
       "ok": 51,
-      "429": 0,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 0,
+      "falhas_definitivas": 1,
       "html_invalido": 2,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 0,
-      "proxy_hit": 0,
-      "proxmint_listas": 0,
+      "proxy_fallback": 1,
+      "proxy_hit": 1,
+      "proxmint_listas": 3,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4183,31 +4183,32 @@
       "http_necessario": 2,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
+      "proxy_validados": 19,
       "robo": "series",
-      "quando": "2026-12-21T01:58:13+00:00",
-      "duracao_min": 13.3
+      "quando": "2026-12-21T08:26:45+00:00",
+      "duracao_min": 16.6
     },
     "acumulado": {
-      "requisicoes": 6462,
-      "ok": 5320,
-      "429": 161,
+      "requisicoes": 6519,
+      "ok": 5371,
+      "429": 162,
       "5xx": 0,
       "retries": 6,
-      "falhas_definitivas": 155,
-      "html_invalido": 48,
+      "falhas_definitivas": 156,
+      "html_invalido": 50,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 155,
-      "proxy_hit": 88,
-      "proxmint_listas": 361,
+      "proxy_fallback": 156,
+      "proxy_hit": 89,
+      "proxmint_listas": 364,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 637,
+      "http_necessario": 639,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1483
+      "proxy_validados": 1502
     }
   }
 }
