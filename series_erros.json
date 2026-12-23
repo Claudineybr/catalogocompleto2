@@ -2,32 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T05:53:20+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://marcosx7.blogspot.com",
-      "posts": 1653,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-07T05:53:43+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-apenas-um-show.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp2e01.html",
-      "temp_titulo": 2,
-      "temp_pagina": 1,
-      "ep": 1
-    },
-    {
-      "quando": "2026-12-07T05:53:43+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-apenas-um-show.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp1e10_8.html",
-      "temp_href": 1,
-      "ep_href": 10,
-      "temp_titulo": 2,
-      "ep_titulo": 10
-    },
-    {
       "quando": "2026-12-07T05:53:43+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/04/inix-apenas-um-show.html",
@@ -4084,15 +4058,34 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-23T20:30:11+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-23T20:34:36+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-23T20:34:51+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 52,
+      "requisicoes": 51,
       "ok": 51,
-      "429": 1,
+      "429": 0,
       "5xx": 0,
-      "retries": 1,
+      "retries": 0,
       "falhas_definitivas": 0,
       "html_invalido": 2,
       "serie_inconsistente": 0,
@@ -4108,17 +4101,17 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-23T14:49:18+00:00",
-      "duracao_min": 15.6
+      "quando": "2026-12-23T20:34:51+00:00",
+      "duracao_min": 13.4
     },
     "acumulado": {
-      "requisicoes": 6938,
-      "ok": 5779,
+      "requisicoes": 6989,
+      "ok": 5830,
       "429": 167,
       "5xx": 0,
       "retries": 7,
       "falhas_definitivas": 160,
-      "html_invalido": 66,
+      "html_invalido": 68,
       "serie_inconsistente": 32,
       "conflitos": 0,
       "proxy_fallback": 160,
@@ -4128,7 +4121,7 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 655,
+      "http_necessario": 657,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
       "proxy_validados": 1567
