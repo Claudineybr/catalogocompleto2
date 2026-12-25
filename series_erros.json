@@ -2,40 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T05:57:41+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-07T05:58:57+00:00",
-      "tipo": "html_invalido",
-      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
-      "detalhe": "truncado (sem </html>)"
-    },
-    {
-      "quando": "2026-12-07T06:00:17+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-ponto-cego.html",
-      "href": "https://marcosx7.blogspot.com/2025/04/arc-tp1e13.html",
-      "temp_href": 1,
-      "ep_href": 13,
-      "temp_titulo": 1,
-      "ep_titulo": 12
-    },
-    {
-      "quando": "2026-12-07T06:01:00+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/blog-post_6.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e02_24.html",
-      "temp_href": 1,
-      "ep_href": 2,
-      "temp_titulo": 1,
-      "ep_titulo": 3
-    },
-    {
       "quando": "2026-12-07T06:01:00+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/04/blog-post_6.html",
@@ -4037,22 +4003,49 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-25T00:37:13+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-25T00:41:35+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-25T00:41:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-25T00:42:26+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 51,
+      "requisicoes": 52,
       "ok": 51,
-      "429": 0,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 0,
+      "falhas_definitivas": 1,
       "html_invalido": 2,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 0,
-      "proxy_hit": 0,
-      "proxmint_listas": 0,
+      "proxy_fallback": 1,
+      "proxy_hit": 1,
+      "proxmint_listas": 3,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4060,31 +4053,32 @@
       "http_necessario": 2,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
+      "proxy_validados": 9,
       "robo": "series",
-      "quando": "2026-12-24T20:38:04+00:00",
-      "duracao_min": 13.3
+      "quando": "2026-12-25T00:42:26+00:00",
+      "duracao_min": 13.7
     },
     "acumulado": {
-      "requisicoes": 7196,
-      "ok": 6034,
-      "429": 169,
+      "requisicoes": 7248,
+      "ok": 6085,
+      "429": 170,
       "5xx": 0,
       "retries": 7,
-      "falhas_definitivas": 162,
-      "html_invalido": 76,
+      "falhas_definitivas": 163,
+      "html_invalido": 78,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 162,
-      "proxy_hit": 95,
-      "proxmint_listas": 382,
+      "proxy_fallback": 163,
+      "proxy_hit": 96,
+      "proxmint_listas": 385,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 665,
+      "http_necessario": 667,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1620
+      "proxy_validados": 1629
     }
   }
 }
