@@ -5,34 +5,6 @@
       "quando": "2026-12-07T06:03:22+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e13.html",
-      "temp_href": 1,
-      "ep_href": 13,
-      "temp_titulo": 2,
-      "ep_titulo": 22
-    },
-    {
-      "quando": "2026-12-07T06:03:22+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e13.html",
-      "temp_titulo": 2,
-      "temp_pagina": 1,
-      "ep": 22
-    },
-    {
-      "quando": "2026-12-07T06:03:22+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e23.html",
-      "temp_titulo": 1,
-      "temp_pagina": 2,
-      "ep": 23
-    },
-    {
-      "quando": "2026-12-07T06:03:22+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
       "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e19_1.html",
       "temp_href": 1,
       "ep_href": 19,
@@ -4017,22 +3989,41 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-25T14:36:03+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-25T14:40:28+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-25T14:40:43+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 54,
+      "requisicoes": 51,
       "ok": 51,
-      "429": 1,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 0,
       "html_invalido": 2,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 1,
-      "proxmint_listas": 3,
+      "proxy_fallback": 0,
+      "proxy_hit": 0,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4040,19 +4031,18 @@
       "http_necessario": 2,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 22,
       "robo": "series",
-      "quando": "2026-12-25T07:00:30+00:00",
-      "duracao_min": 14.9
+      "quando": "2026-12-25T14:40:43+00:00",
+      "duracao_min": 13.5
     },
     "acumulado": {
-      "requisicoes": 7302,
-      "ok": 6136,
+      "requisicoes": 7353,
+      "ok": 6187,
       "429": 171,
       "5xx": 0,
       "retries": 7,
       "falhas_definitivas": 164,
-      "html_invalido": 80,
+      "html_invalido": 82,
       "serie_inconsistente": 32,
       "conflitos": 0,
       "proxy_fallback": 164,
@@ -4062,7 +4052,7 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 669,
+      "http_necessario": 671,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
       "proxy_validados": 1651
