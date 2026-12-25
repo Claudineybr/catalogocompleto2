@@ -2,40 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T06:03:22+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e19_1.html",
-      "temp_href": 1,
-      "ep_href": 19,
-      "temp_titulo": 1,
-      "ep_titulo": 20
-    },
-    {
-      "quando": "2026-12-07T06:03:22+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "slug": "que_legal_scooby_doo",
-      "problemas": [
-        "T1: faltam episódios [13]",
-        "T2: faltam episódios [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]"
-      ],
-      "encontrado": {
-        "T1": 25,
-        "T2": 1
-      }
-    },
-    {
-      "quando": "2026-12-07T06:06:17+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-lost.html",
-      "href": "https://viniraveon.blogspot.com/2025/03/inix-tp2e11_31.html",
-      "temp_href": 2,
-      "ep_href": 11,
-      "temp_titulo": 2,
-      "ep_titulo": 10
-    },
-    {
       "quando": "2026-12-07T06:06:17+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/03/inix-lost.html",
@@ -4008,6 +3974,25 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-25T20:08:56+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-25T20:13:20+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-25T20:13:35+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
@@ -4032,17 +4017,17 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-25T14:40:43+00:00",
-      "duracao_min": 13.5
+      "quando": "2026-12-25T20:13:35+00:00",
+      "duracao_min": 13.6
     },
     "acumulado": {
-      "requisicoes": 7353,
-      "ok": 6187,
+      "requisicoes": 7404,
+      "ok": 6238,
       "429": 171,
       "5xx": 0,
       "retries": 7,
       "falhas_definitivas": 164,
-      "html_invalido": 82,
+      "html_invalido": 84,
       "serie_inconsistente": 32,
       "conflitos": 0,
       "proxy_fallback": 164,
@@ -4052,7 +4037,7 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 671,
+      "http_necessario": 673,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
       "proxy_validados": 1651
