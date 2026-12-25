@@ -808,12 +808,12 @@
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-24T21:45:14+00:00",
+      "quando": "2026-12-25T02:02:41+00:00",
       "duracao_min": 7.8
     },
     "acumulado": {
-      "requisicoes": 3571,
-      "ok": 3362,
+      "requisicoes": 3603,
+      "ok": 3394,
       "429": 105,
       "5xx": 0,
       "retries": 7,
