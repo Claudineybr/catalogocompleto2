@@ -2,45 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T06:06:17+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-lost.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_18.html",
-      "temp_href": 1,
-      "ep_href": 1,
-      "temp_titulo": 5,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-07T06:06:17+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-lost.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp6e01.html",
-      "temp_href": 6,
-      "ep_href": 1,
-      "temp_titulo": 6,
-      "ep_titulo": 17
-    },
-    {
-      "quando": "2026-12-07T06:06:17+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-lost.html",
-      "slug": "lost",
-      "problemas": [
-        "T6E17 aparece 2x com URLs diferentes",
-        "T2: faltam episódios [11]",
-        "T6: faltam episódios [1]"
-      ],
-      "encontrado": {
-        "T1": 25,
-        "T2": 23,
-        "T3": 23,
-        "T4": 14,
-        "T5": 17,
-        "T6": 17
-      }
-    },
-    {
       "quando": "2026-12-07T06:06:41+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/03/inix-tp3e01_91.html",
@@ -3980,22 +3941,41 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-26T04:06:07+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-26T04:10:32+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-26T04:10:47+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 53,
+      "requisicoes": 51,
       "ok": 51,
-      "429": 1,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 0,
       "html_invalido": 2,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 1,
-      "proxmint_listas": 3,
+      "proxy_fallback": 0,
+      "proxy_hit": 0,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4003,19 +3983,18 @@
       "http_necessario": 2,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 24,
       "robo": "series",
-      "quando": "2026-12-26T00:01:07+00:00",
-      "duracao_min": 14.3
+      "quando": "2026-12-26T04:10:47+00:00",
+      "duracao_min": 13.4
     },
     "acumulado": {
-      "requisicoes": 7457,
-      "ok": 6289,
+      "requisicoes": 7508,
+      "ok": 6340,
       "429": 172,
       "5xx": 0,
       "retries": 7,
       "falhas_definitivas": 165,
-      "html_invalido": 86,
+      "html_invalido": 88,
       "serie_inconsistente": 32,
       "conflitos": 0,
       "proxy_fallback": 165,
@@ -4025,7 +4004,7 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 675,
+      "http_necessario": 677,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
       "proxy_validados": 1675
