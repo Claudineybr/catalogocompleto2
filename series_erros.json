@@ -2,40 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T06:48:28+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-bridgerton.html",
-      "href": "https://viniraveon.blogspot.com/2025/03/inix-tp1e12_29.html",
-      "temp_href": 1,
-      "ep_href": 12,
-      "temp_titulo": 2,
-      "ep_titulo": 4
-    },
-    {
-      "quando": "2026-12-07T06:48:28+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-bridgerton.html",
-      "slug": "bridgerton",
-      "problemas": [
-        "temporadas [4] existem em disco mas não foram achadas na página"
-      ],
-      "encontrado": {
-        "T1": 8,
-        "T2": 8,
-        "T3": 4
-      }
-    },
-    {
-      "quando": "2026-12-07T06:48:53+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-x-men-evolution-2000.html",
-      "href": "https://viniraveon.blogspot.com/2025/03/inix-tp3e05_27.html",
-      "temp_href": 3,
-      "ep_href": 5,
-      "temp_titulo": 3,
-      "ep_titulo": 6
-    },
-    {
       "quando": "2026-12-07T06:48:53+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/03/inix-x-men-evolution-2000.html",
@@ -3915,6 +3881,25 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-27T18:48:42+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-27T18:53:03+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T18:53:18+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
@@ -3939,17 +3924,17 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-27T13:59:59+00:00",
+      "quando": "2026-12-27T18:53:18+00:00",
       "duracao_min": 13.1
     },
     "acumulado": {
-      "requisicoes": 7830,
-      "ok": 6646,
+      "requisicoes": 7881,
+      "ok": 6697,
       "429": 175,
       "5xx": 0,
       "retries": 7,
       "falhas_definitivas": 168,
-      "html_invalido": 100,
+      "html_invalido": 102,
       "serie_inconsistente": 32,
       "conflitos": 0,
       "proxy_fallback": 168,
@@ -3959,7 +3944,7 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 689,
+      "http_necessario": 691,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
       "proxy_validados": 1724
