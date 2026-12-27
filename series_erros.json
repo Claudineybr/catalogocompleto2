@@ -2,49 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-07T06:48:07+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-hannibal.html",
-      "href": "https://viniraveon.blogspot.com/2025/03/inix-tp2e02_59.html",
-      "temp_titulo": 2,
-      "temp_pagina": 3,
-      "ep": 2
-    },
-    {
-      "quando": "2026-12-07T06:48:07+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-hannibal.html",
-      "href": "https://viniraveon.blogspot.com/2025/03/inix-tp3e07_30.html",
-      "temp_titulo": 3,
-      "temp_pagina": 2,
-      "ep": 7
-    },
-    {
-      "quando": "2026-12-07T06:48:07+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-hannibal.html",
-      "href": "https://viniraveon.blogspot.com/2025/03/inix-tp3e04_81.html",
-      "temp_href": 3,
-      "ep_href": 4,
-      "temp_titulo": 3,
-      "ep_titulo": 5
-    },
-    {
-      "quando": "2026-12-07T06:48:07+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-hannibal.html",
-      "slug": "hannibal",
-      "problemas": [
-        "T2E2 aparece 2x com URLs diferentes",
-        "T3: faltam episódios [2]"
-      ],
-      "encontrado": {
-        "T1": 13,
-        "T2": 14,
-        "T3": 12
-      }
-    },
-    {
       "quando": "2026-12-07T06:48:28+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/03/inix-bridgerton.html",
@@ -3942,11 +3899,38 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-27T06:22:10+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-27T06:26:36+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T06:26:51+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T06:28:13+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 63,
+      "requisicoes": 54,
       "ok": 51,
       "429": 1,
       "5xx": 0,
@@ -3965,32 +3949,32 @@
       "http_necessario": 2,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 12,
+      "proxy_validados": 21,
       "robo": "series",
-      "quando": "2026-12-27T00:35:23+00:00",
-      "duracao_min": 19.1
+      "quando": "2026-12-27T06:28:13+00:00",
+      "duracao_min": 15.1
     },
     "acumulado": {
-      "requisicoes": 7725,
-      "ok": 6544,
-      "429": 174,
+      "requisicoes": 7779,
+      "ok": 6595,
+      "429": 175,
       "5xx": 0,
       "retries": 7,
-      "falhas_definitivas": 167,
-      "html_invalido": 96,
+      "falhas_definitivas": 168,
+      "html_invalido": 98,
       "serie_inconsistente": 32,
       "conflitos": 0,
-      "proxy_fallback": 167,
-      "proxy_hit": 100,
-      "proxmint_listas": 397,
+      "proxy_fallback": 168,
+      "proxy_hit": 101,
+      "proxmint_listas": 400,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8211,
       "feed_hit": 2,
-      "http_necessario": 685,
+      "http_necessario": 687,
       "playwright_skip": 481,
       "episodios_tp_encontrados": 10097,
-      "proxy_validados": 1703
+      "proxy_validados": 1724
     }
   }
 }
