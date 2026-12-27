@@ -193,55 +193,181 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-27T21:11:16+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/05/inix-scarlet-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T21:14:15+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T21:18:38+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T21:29:31+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T21:29:31+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
+      "href": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e07_0964997324.html",
+      "temp_href": 5,
+      "ep_href": 7,
+      "temp_titulo": 5,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-27T21:29:31+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
+      "href": "https://viniraveon.blogspot.com/2026/05/inix-big-bang-teoria-tp5e25.html",
+      "temp_href": 5,
+      "ep_href": 25,
+      "temp_titulo": 5,
+      "ep_titulo": 24
+    },
+    {
+      "quando": "2026-12-27T21:29:46+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T21:37:16+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "serie": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html"
+    },
+    {
+      "quando": "2026-12-27T21:37:16+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-27T21:39:49+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e11_23.html",
+      "temp_href": 4,
+      "ep_href": 11,
+      "temp_titulo": 1,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-27T21:39:49+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e12_23.html",
+      "temp_href": 4,
+      "ep_href": 12,
+      "temp_titulo": 1,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-27T21:39:49+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e13_23.html",
+      "temp_href": 4,
+      "ep_href": 13,
+      "temp_titulo": 1,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2026-12-27T21:40:34+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-o-castelo-no-ceu-1986-legendado.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T21:46:03+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T21:49:02+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-27T21:49:27+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 111,
-      "ok": 106,
-      "429": 5,
+      "requisicoes": 128,
+      "ok": 108,
+      "429": 3,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 5,
+      "falhas_definitivas": 3,
       "html_invalido": 2,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 5,
-      "proxy_hit": 5,
-      "proxmint_listas": 13,
+      "proxy_fallback": 3,
+      "proxy_hit": 2,
+      "proxmint_listas": 9,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 227,
+      "skip_perfeito": 434,
       "feed_hit": 0,
-      "http_necessario": 8,
+      "http_necessario": 3,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 228,
-      "proxy_validados": 61,
+      "episodios_tp_encontrados": 560,
+      "proxy_validados": 52,
       "robo": "series",
-      "quando": "2026-12-27T21:01:54+00:00",
-      "duracao_min": 37.9
+      "quando": "2026-12-27T21:49:27+00:00",
+      "duracao_min": 46.2
     },
     "acumulado": {
-      "requisicoes": 111,
-      "ok": 106,
-      "429": 5,
+      "requisicoes": 239,
+      "ok": 214,
+      "429": 8,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 5,
-      "html_invalido": 2,
+      "falhas_definitivas": 8,
+      "html_invalido": 4,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 5,
-      "proxy_hit": 5,
-      "proxmint_listas": 13,
+      "proxy_fallback": 8,
+      "proxy_hit": 7,
+      "proxmint_listas": 22,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 227,
+      "skip_perfeito": 661,
       "feed_hit": 0,
-      "http_necessario": 8,
+      "http_necessario": 11,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 228,
-      "proxy_validados": 61
+      "episodios_tp_encontrados": 788,
+      "proxy_validados": 113
     }
   }
 }
