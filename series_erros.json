@@ -1,0 +1,247 @@
+{
+  "contagem": {},
+  "eventos": [
+    {
+      "quando": "2026-12-27T20:40:14+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T20:40:14+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/12/inix-criatura-de-gyeongseong-2023.html",
+      "href": "https://viniraveon.blogspot.com/2026/12/inix-criatura-de-gyeongseong-2023-tp1e03_0890895295.html",
+      "temp_href": 1,
+      "ep_href": 3,
+      "temp_titulo": 2,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2026-12-27T20:40:59+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/12/inix-criatura-de-gyeongseong-2023-tp1e03_0890895295.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T20:41:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/12/inix-criatura-de-gyeongseong-2023-tp2e04.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e01_0716321220.html",
+      "temp_href": 1,
+      "ep_href": 1,
+      "temp_titulo": 2,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e02_01761615356.html",
+      "temp_href": 1,
+      "ep_href": 2,
+      "temp_titulo": 2,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e03_0371522796.html",
+      "temp_href": 1,
+      "ep_href": 3,
+      "temp_titulo": 2,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e04_0738853011.html",
+      "temp_href": 1,
+      "ep_href": 4,
+      "temp_titulo": 2,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e05_01066649620.html",
+      "temp_href": 1,
+      "ep_href": 5,
+      "temp_titulo": 2,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e06_01547804610.html",
+      "temp_href": 1,
+      "ep_href": 6,
+      "temp_titulo": 2,
+      "ep_titulo": 6
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e07.html",
+      "temp_href": 1,
+      "ep_href": 7,
+      "temp_titulo": 2,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e08.html",
+      "temp_href": 1,
+      "ep_href": 8,
+      "temp_titulo": 2,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e09.html",
+      "temp_href": 1,
+      "ep_href": 9,
+      "temp_titulo": 2,
+      "ep_titulo": 9
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp1e10.html",
+      "temp_href": 1,
+      "ep_href": 10,
+      "temp_titulo": 2,
+      "ep_titulo": 10
+    },
+    {
+      "quando": "2026-12-27T20:45:57+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/10/inix-into-badlands-2015_0835136260.html",
+      "href": "https://viniraveon.blogspot.com/2026/10/inix-into-badlands-2015-tp3e03.html",
+      "temp_href": 3,
+      "ep_href": 3,
+      "temp_titulo": 3,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-27T20:47:02+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/07/inix-elize-sombras-de-uma-mulher-2026.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T20:52:39+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T20:54:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/06/inix-alem-do-ceu-2020.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T20:57:21+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-27T20:59:38+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/06/inix-bubble-2022.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-27T21:01:30+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-27T21:01:54+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
+    }
+  ],
+  "metricas": {
+    "ultima_run": {
+      "requisicoes": 111,
+      "ok": 106,
+      "429": 5,
+      "5xx": 0,
+      "retries": 0,
+      "falhas_definitivas": 5,
+      "html_invalido": 2,
+      "serie_inconsistente": 0,
+      "conflitos": 0,
+      "proxy_fallback": 5,
+      "proxy_hit": 5,
+      "proxmint_listas": 13,
+      "link_em_a_href": 0,
+      "link_convertido_w2embed": 0,
+      "skip_perfeito": 227,
+      "feed_hit": 0,
+      "http_necessario": 8,
+      "playwright_skip": 0,
+      "episodios_tp_encontrados": 228,
+      "proxy_validados": 61,
+      "robo": "series",
+      "quando": "2026-12-27T21:01:54+00:00",
+      "duracao_min": 37.9
+    },
+    "acumulado": {
+      "requisicoes": 111,
+      "ok": 106,
+      "429": 5,
+      "5xx": 0,
+      "retries": 0,
+      "falhas_definitivas": 5,
+      "html_invalido": 2,
+      "serie_inconsistente": 0,
+      "conflitos": 0,
+      "proxy_fallback": 5,
+      "proxy_hit": 5,
+      "proxmint_listas": 13,
+      "link_em_a_href": 0,
+      "link_convertido_w2embed": 0,
+      "skip_perfeito": 227,
+      "feed_hit": 0,
+      "http_necessario": 8,
+      "playwright_skip": 0,
+      "episodios_tp_encontrados": 228,
+      "proxy_validados": 61
+    }
+  }
+}
