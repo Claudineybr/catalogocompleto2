@@ -64,7 +64,7 @@ jobs:
 
       - name: Instalar dependências Python
         run: |
-          pip install beautifulsoup4 requests
+          pip install beautifulsoup4 requests proxmint
 
       - name: Baixar repositório
         uses: actions/checkout@v5
@@ -133,7 +133,7 @@ jobs:
 
       - name: Instalar dependências Python
         run: |
-          pip install playwright beautifulsoup4 requests
+          pip install playwright beautifulsoup4 requests proxmint
           playwright install --with-deps chromium
 
       - name: Configurar Playwright
