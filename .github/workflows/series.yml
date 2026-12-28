@@ -1625,6 +1625,22 @@ jobs:
                   titulo_ep = re.sub(r"^Epis[oó]dio\s*\d+\s*[-–:]\s*", "", titulo_ep, flags=re.I)
                   titulo_ep = titulo_ep.strip()
 
+                  # Não deixa o mesmo T/E entrar duas vezes (links repetidos com títulos diferentes):
+                  # se o link novo bate com o próprio endereço e o anterior não, fica o link novo.
+                  chave_atual = (int(temporada), int(num))
+                  href_te = _HREF_TE.search(href)
+                  href_bate = bool(href_te and int(href_te.group(1)) == chave_atual[0] and int(href_te.group(2)) == chave_atual[1])
+                  dup_i = next((i for i, e in enumerate(eps) if int(e["temp"]) == chave_atual[0] and int(e["ep"]) == chave_atual[1]), None)
+                  if dup_i is not None:
+                      ant = eps[dup_i]
+                      hb = _HREF_TE.search(ant["url"])
+                      ant_bate = bool(hb and int(hb.group(1)) == int(ant["temp"]) and int(hb.group(2)) == int(ant["ep"]))
+                      log(f"    (Episódio repetido T{chave_atual[0]}E{chave_atual[1]}: mantendo {'o link novo' if (href_bate and not ant_bate) else 'o primeiro'} ({href_abs}))")
+                      evento("episodio_duplicado", url, href=href_abs, href_anterior=ant["url"], temp=chave_atual[0], ep=chave_atual[1])
+                      if href_bate and not ant_bate:
+                          eps[dup_i] = {"temp": temporada, "ep": str(num), "titulo": titulo_ep, "url": href_abs}
+                      continue
+
                   eps.append({"temp": temporada, "ep": str(num), "titulo": titulo_ep, "url": href_abs})
 
               return eps
@@ -1662,6 +1678,50 @@ jobs:
               if sumiu:
                   problemas.append(f"temporadas {sumiu} existem em disco mas não foram achadas na página")
               return problemas
+
+
+          def reconciliar_temporadas(slug, titulo_serie, eps, ind="    "):
+              """Arquivos de temporada que sumiu da página (ex.: T6 que na verdade é T1):
+              migra ou apaga usando o NxM.mp4 do contentUrl, para a série não ficar travada."""
+              por_chave = {(int(e["temp"]), int(e["ep"])): e for e in eps}
+              migrados = removidos = 0
+              for f in sorted(Path(".").glob(f"{slug}_t*ep*.html")):
+                  m = re.match(rf"^{re.escape(slug)}_t(\d+)ep(\d+)(?:_\d+)?\.html$", f.name)
+                  if not m:
+                      continue
+                  tf, ef = int(m.group(1)), int(m.group(2))
+                  if (tf, ef) in por_chave:
+                      continue
+                  d = checar_defeitos(f)
+                  if not d["link"]:
+                      continue
+                  vm = re.search(r"/(\d{1,2})x(\d{1,3})\.(?:mp4|m3u8)", d["link"], re.I)
+                  if not vm:
+                      continue
+                  vt, ve = int(vm.group(1)), int(vm.group(2))
+                  if (vt, ve) not in por_chave:
+                      continue
+                  destino = Path(f"{slug}_t{vt:02d}ep{ve:02d}.html")
+                  if destino.exists():
+                      if destino != f:
+                          f.unlink()
+                          removidos += 1
+                          log(f"{ind}(Removido {f.name}: o conteúdo é T{vt}E{ve} e já existe {destino.name})")
+                      continue
+                  it = por_chave[(vt, ve)]
+                  nome_json = nome_episodio(titulo_serie, vt, ve, it["titulo"])
+                  try:
+                      salvar_html(destino, nome_json, d["link"], d["capa"] or PLACEHOLDER)
+                      f.unlink()
+                      migrados += 1
+                      log(f"{ind}(Migrado {f.name} -> {destino.name}: o conteúdo é T{vt}E{ve})")
+                      evento("temporada_migrada", slug=slug, de=f.name, para=destino.name)
+                  except Exception as e:
+                      log(f"{ind}(Não consegui migrar {f.name}: {e})")
+              if migrados or removidos:
+                  METRICAS["temporadas_migradas"] = METRICAS.get("temporadas_migradas", 0) + migrados
+                  METRICAS["temporadas_removidas"] = METRICAS.get("temporadas_removidas", 0) + removidos
+              return migrados, removidos
 
 
           async def obter_link_episodio(ctx, url_ep):
@@ -1759,6 +1819,9 @@ jobs:
               log(f"    Série '{titulo}' ({slug}) - {len(eps)} eps. Por temporada: "
                   + ", ".join(f"T{t}={n}" for t, n in sorted(contagem.items())))
 
+              # Antes de validar: migra/apaga temporada que não está mais na página (ex.: T6 -> T1).
+              reconciliar_temporadas(slug, titulo, eps)
+
               problemas = validar_estrutura(slug, eps, totais)
               if problemas:
                   METRICAS["serie_inconsistente"] += 1
@@ -1766,10 +1829,15 @@ jobs:
                       log(f"    [⚠️] INCONSISTÊNCIA: {p}")
                   evento("serie_inconsistente", url_serie, slug=slug, problemas=problemas,
                          encontrado={f"T{t}": n for t, n in sorted(contagem.items())})
-                  anexar_linha(ARQ_INCONSIST, f"{url_serie}  # {slug}: " + "; ".join(problemas))
+                  linha_inconsist = f"{url_serie}  # {slug}: " + "; ".join(problemas)
+                  if linha_inconsist not in ler_linhas(ARQ_INCONSIST):
+                      anexar_linha(ARQ_INCONSIST, linha_inconsist)
                   registrar_revisao(url_serie, f"série inconsistente ({slug}): " + "; ".join(problemas))
-                  log("    Nenhum arquivo foi criado/alterado/removido para esta série.")
-                  return "inconsistente"
+                  # Só trava se sobrou temporada em disco que não existe na página (para não duplicar).
+                  # Episódio faltando no texto do site não impede gravar os episódios válidos.
+                  if any("existem em disco" in p for p in problemas):
+                      log("    Nenhum arquivo foi criado/alterado/removido para esta série.")
+                      return "inconsistente"
 
               for it in eps:
                   if tempo_esgotado():
