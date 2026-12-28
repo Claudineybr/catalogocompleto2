@@ -175,8 +175,9 @@ jobs:
           PROXY_CACHE_TIME = 0
           PROXY_CACHE_TTL = 300
           PROXY_RETRY_APOS = 0          # se nenhum proxy passou no teste, não refaz a busca por 2 min
-          PROXY_MAX = 20                # tamanho máximo da escadinha
-          PROXY_POR_FONTE = 40          # candidatos pegos de cada fonte antes do teste
+          PROXY_MAX = 0                 # 0 = sem limite: usa todos os proxies validados
+          PROXY_POR_FONTE = 100         # candidatos pegos de cada fonte antes do teste
+          PROXY_ESPERA = float(os.environ.get("PROXY_ESPERA_SEG") or 5)   # espera entre tentativas de proxy
           PROXY_TESTE_TIMEOUT = 8
           FONTE_ORDEM = {"geonode": 0, "proxyscrape": 1, "proxmint": 2}   # desempate quando a velocidade é igual
           _PROXY_FONTE = {}
@@ -263,7 +264,8 @@ jobs:
               bons = [(t, p) for t, p in zip(tempos, candidatos) if t is not None]
               bons.sort(key=lambda x: (round(x[0], 1), FONTE_ORDEM.get(_PROXY_FONTE.get(x[1]), 9)))
               METRICAS["proxy_validados"] = METRICAS.get("proxy_validados", 0) + len(bons)
-              PROXY_CACHE = [p for _, p in bons][:PROXY_MAX]
+              validos = [p for _, p in bons]
+              PROXY_CACHE = validos[:PROXY_MAX] if PROXY_MAX else validos
               PROXY_CACHE_TIME = time.time()
               if not PROXY_CACHE:
                   PROXY_RETRY_APOS = time.time() + 120
@@ -397,11 +399,13 @@ jobs:
                   return 429, ""
               METRICAS["proxy_fallback"] += 1
               METRICAS["proxmint_listas"] += 1
-              log(f"    [429] Direto bloqueado. Testando {len(proxies)} proxies do Proxmint...")
+              log(f"    [429] Direto bloqueado. Testando todos os {len(proxies)} proxies validados...")
               for i, proxy in enumerate(list(proxies)):
+                  if i:
+                      time.sleep(PROXY_ESPERA)
                   try:
-                      _esperar_vez()
                       METRICAS["requisicoes"] += 1
+                      _estado["ultima"] = time.time()
                       t0 = time.time()
                       r = requests.get(url, headers=HEADERS, timeout=timeout,
                                        proxies={"http": proxy, "https": proxy})
