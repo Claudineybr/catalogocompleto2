@@ -127,6 +127,24 @@ jobs:
               novas = [l for l in linhas if l.strip().rstrip("/") not in urls]
               p.write_text("\n".join(novas) + ("\n" if novas else ""), encoding="utf-8")
               print(f"{nome}: removidas {len(linhas) - len(novas)} linha(s)")
+          # prioridade: coloca as inconsistentes no topo da fila (na ordem em que estão na lista)
+          fila_p = Path("series_fila.txt")
+          if fila_p.exists():
+              linhas = [l.strip() for l in fila_p.read_text(encoding="utf-8").splitlines() if l.strip()]
+              norm = lambda u: u.strip().rstrip("/")
+              set_urls = {norm(u) for u in urls}
+              # recupera a ordem original das URLs na lista
+              ordem = []
+              for l in arq.read_text(encoding="utf-8").splitlines():
+                  u = norm(re.split(r"\s+#", l, maxsplit=1)[0])
+                  if u in set_urls and u not in ordem:
+                      ordem.append(u)
+              na_fila = {norm(u) for u in linhas}
+              prioridade = [u for u in ordem if u in na_fila]
+              resto = [u for u in linhas if norm(u) not in set_urls]
+              fora = [u for u in ordem if u not in na_fila]
+              fila_p.write_text("\n".join(prioridade + resto + fora) + "\n", encoding="utf-8")
+              print(f"series_fila.txt: {len(prioridade)} inconsistente(s) movida(s) para o topo da fila.")
           # as que continuarem inconsistentes são registradas de novo pelo robô
           arq.write_text("", encoding="utf-8")
           PYX
@@ -1651,7 +1669,11 @@ jobs:
 
 
           def validar_estrutura(slug, eps, totais):
+              """Devolve (problemas, avisos). Só problemas reais (duplicado, episódio faltando,
+              temporada errada em disco) voltam a série para a fila. Divergência de total conhecido
+              é só aviso e não reenfileira."""
               problemas = []
+              avisos = []
               por_temp = {}
               chaves = {}
               for e in eps:
@@ -1669,10 +1691,10 @@ jobs:
               for t, total in conhecido.items():
                   achou = len(set(por_temp.get(int(t), [])))
                   if achou != int(total):
-                      problemas.append(f"T{t}: esperado {total} eps, encontrado {achou}")
+                      avisos.append(f"T{t}: esperado {total} eps, encontrado {achou}")
               for t in por_temp:
                   if conhecido and str(t) not in conhecido:
-                      problemas.append(f"T{t} não existe no total conhecido {sorted(conhecido)}")
+                      avisos.append(f"T{t} não existe no total conhecido {sorted(conhecido)}")
               em_disco = set()
               for f in Path(".").glob(f"{slug}_t*e*.html"):
                   m = _EP_ARQ.search(f.name)
@@ -1681,7 +1703,7 @@ jobs:
               sumiu = sorted(em_disco - set(por_temp))
               if sumiu:
                   problemas.append(f"temporadas {sumiu} existem em disco mas não foram achadas na página")
-              return problemas
+              return problemas, avisos
 
 
           def reconciliar_temporadas(slug, titulo_serie, eps, ind="    "):
@@ -1826,7 +1848,13 @@ jobs:
               # Antes de validar: migra/apaga temporada que não está mais na página (ex.: T6 -> T1).
               reconciliar_temporadas(slug, titulo, eps)
 
-              problemas = validar_estrutura(slug, eps, totais)
+              problemas, avisos = validar_estrutura(slug, eps, totais)
+              # Aviso (ex.: total conhecido divergente, título do post divergente) NÃO reenfileira a série.
+              if avisos:
+                  for a in avisos:
+                      log(f"    [⚠️] AVISO: {a}")
+                  evento("serie_aviso", url_serie, slug=slug, avisos=avisos)
+                  registrar_revisao(url_serie, f"aviso ({slug}): " + "; ".join(avisos))
               if problemas:
                   METRICAS["serie_inconsistente"] += 1
                   for p in problemas:
