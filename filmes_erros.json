@@ -1030,55 +1030,135 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:16:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/duologia-divertidamente.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:18:40+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/colega-monster-high.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:19:53+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/colecao-tinker-bell.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:21:24+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/saga-matrix.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:22:27+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/saga-missao-impossivel.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:23:40+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/quadrilogia-carga-explosiva.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:25:22+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/quadrilogia-thor.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:27:24+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/a-serie-velozes-e-furiosos.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:30:40+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-historias-assustadoras-para-contar.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T06:31:45+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-scooby-doo-e-o-monstro-do-lago.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 46,
-      "ok": 38,
-      "429": 6,
+      "requisicoes": 64,
+      "ok": 51,
+      "429": 10,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 6,
+      "falhas_definitivas": 10,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 6,
-      "proxy_hit": 6,
-      "pausas_evitadas": 98,
-      "http_realizados": 1,
-      "playwright_skip": 5,
-      "proxmint_listas": 12,
-      "link_em_a_href": 3,
-      "link_convertido_w2embed": 3,
-      "multifilme_paginas": 0,
+      "proxy_fallback": 10,
+      "proxy_hit": 10,
+      "pausas_evitadas": 85,
+      "http_realizados": 14,
+      "playwright_skip": 8,
+      "proxmint_listas": 19,
+      "link_em_a_href": 4,
+      "link_convertido_w2embed": 124,
+      "multifilme_paginas": 11,
       "multifilme_arquivos": 0,
-      "proxy_validados": 61,
+      "proxy_validados": 111,
       "robo": "filmes",
-      "quando": "2026-12-28T06:06:54+00:00",
-      "duracao_min": 15.0
+      "quando": "2026-12-28T06:32:17+00:00",
+      "duracao_min": 24.2
     },
     "acumulado": {
-      "requisicoes": 1756,
-      "ok": 1552,
-      "429": 128,
+      "requisicoes": 1820,
+      "ok": 1603,
+      "429": 138,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 128,
+      "falhas_definitivas": 138,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 128,
-      "proxy_hit": 127,
-      "pausas_evitadas": 4115,
-      "http_realizados": 43,
-      "playwright_skip": 202,
-      "proxmint_listas": 266,
-      "link_em_a_href": 19,
-      "link_convertido_w2embed": 3,
-      "multifilme_paginas": 2,
+      "proxy_fallback": 138,
+      "proxy_hit": 137,
+      "pausas_evitadas": 4200,
+      "http_realizados": 57,
+      "playwright_skip": 210,
+      "proxmint_listas": 285,
+      "link_em_a_href": 23,
+      "link_convertido_w2embed": 127,
+      "multifilme_paginas": 13,
       "multifilme_arquivos": 0,
-      "proxy_validados": 1504
+      "proxy_validados": 1615
     }
   }
 }
