@@ -726,12 +726,68 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:36:40+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-nao-se-preocupe-querida-2022.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:38:29+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-stitches-o-retorno-do-palhaco.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:39:28+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/arc-halloween-2-1981.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:40:29+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-jogo-de-sacrificio-2023.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:41:29+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/blog-post.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:42:29+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-pearl-harbor-2001.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-28T04:43:33+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-risco-maximo-2017.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 49,
-      "ok": 39,
+      "requisicoes": 50,
+      "ok": 40,
       "429": 7,
       "5xx": 0,
       "retries": 0,
@@ -741,40 +797,40 @@
       "conflitos": 0,
       "proxy_fallback": 7,
       "proxy_hit": 7,
-      "pausas_evitadas": 97,
-      "http_realizados": 2,
+      "pausas_evitadas": 98,
+      "http_realizados": 1,
       "playwright_skip": 7,
       "proxmint_listas": 13,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 57,
+      "proxy_validados": 67,
       "robo": "filmes",
-      "quando": "2026-12-28T04:26:35+00:00",
-      "duracao_min": 16.4
+      "quando": "2026-12-28T04:44:34+00:00",
+      "duracao_min": 16.7
     },
     "acumulado": {
-      "requisicoes": 1473,
-      "ok": 1316,
-      "429": 90,
+      "requisicoes": 1523,
+      "ok": 1356,
+      "429": 97,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 90,
+      "falhas_definitivas": 97,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 90,
-      "proxy_hit": 89,
-      "pausas_evitadas": 3528,
-      "http_realizados": 36,
-      "playwright_skip": 160,
-      "proxmint_listas": 195,
+      "proxy_fallback": 97,
+      "proxy_hit": 96,
+      "pausas_evitadas": 3626,
+      "http_realizados": 37,
+      "playwright_skip": 167,
+      "proxmint_listas": 208,
       "link_em_a_href": 16,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 2,
       "multifilme_arquivos": 0,
-      "proxy_validados": 1137
+      "proxy_validados": 1204
     }
   }
 }
