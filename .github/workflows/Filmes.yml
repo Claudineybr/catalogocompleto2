@@ -361,7 +361,8 @@ jobs:
                   return 429, ""
               METRICAS["proxy_fallback"] += 1
               METRICAS["proxmint_listas"] += 1
-              log(f"    [429] Direto bloqueado. Testando todos os {len(proxies)} proxies validados...")
+              proxies_404 = 0
+              log(f"    [429] Direto bloqueado. Testando proxies validados (aborta após 5 erros 404)...")
               for i, proxy in enumerate(list(proxies)):
                   if i:
                       time.sleep(PROXY_ESPERA)
@@ -379,6 +380,11 @@ jobs:
                           return 200, r.text
                       log(f"    [PROXY {i+1}/{len(proxies)} {_PROXY_FONTE.get(proxy, '?')}] {r.status_code} em {dt:.1f}s - próxima")
                       _descartar_proxy(proxy)
+                      if r.status_code == 404:
+                          proxies_404 += 1
+                          if proxies_404 >= 5:
+                              log("    [PROXY] 5 erros 404: desistindo dos proxies restantes.")
+                              return 429, ""
                   except Exception as e:
                       log(f"    [PROXY {i+1}/{len(proxies)} {_PROXY_FONTE.get(proxy, '?')}] Erro: {str(e)[:60]}")
                       _descartar_proxy(proxy)
