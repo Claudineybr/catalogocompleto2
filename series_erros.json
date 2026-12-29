@@ -2,779 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-28T08:43:23+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp02ep03.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:44:09+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp02ep04.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:45:10+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp02ep05.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:47:21+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/contexthttpsschema_27.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:48:02+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp02ep07.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:50:05+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/12/arc-arcanjo-renegado-tp03ep02.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:50:36+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp03ep08.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:51:06+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp03ep04.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:51:37+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp03ep05.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:54:43+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp03ep06.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:55:14+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp03ep07.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:55:44+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp03ep09.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:56:15+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp03ep10.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:56:45+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp04ep01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:57:16+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp04ep02.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:57:46+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp04ep03.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:59:23+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp04ep04.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T08:59:59+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp04ep05.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:00:59+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp04ep06.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:02:21+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp04ep09.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:02:52+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/arc-arcanjo-renegado-tp04ep10.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:03:18+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e0.html",
-      "temp_href": 5,
-      "ep_href": 0,
-      "temp_titulo": 5,
-      "ep_titulo": 2
-    },
-    {
-      "quando": "2026-12-28T09:03:18+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e13.html",
-      "temp_href": 5,
-      "ep_href": 13,
-      "temp_titulo": 6,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-28T09:03:18+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp6e01.html",
-      "temp_href": 6,
-      "ep_href": 1,
-      "temp_titulo": 6,
-      "ep_titulo": 2
-    },
-    {
-      "quando": "2026-12-28T09:03:22+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp2e09.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:03:52+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:22:48+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
-      "serie": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html"
-    },
-    {
-      "quando": "2026-12-28T09:22:48+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-28T09:24:15+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep06.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:34:10+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep06.html",
-      "serie": "https://www.vini7xgrave.site/2025/10/arc-walking-deaddaryl-dixon.html"
-    },
-    {
-      "quando": "2026-12-28T09:34:10+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/10/arc-walking-deaddaryl-dixon.html",
-      "seguidos": 2
-    },
-    {
-      "quando": "2026-12-28T09:36:34+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:48:27+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
-      "serie": "https://www.vini7xgrave.site/2025/10/inix.html"
-    },
-    {
-      "quando": "2026-12-28T09:48:27+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/10/inix.html",
-      "seguidos": 3
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp1e08.html",
-      "temp_href": 1,
-      "ep_href": 8,
-      "temp_titulo": 1,
-      "ep_titulo": 7
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp2e05.html",
-      "temp_href": 2,
-      "ep_href": 5,
-      "temp_titulo": 2,
-      "ep_titulo": 4
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp3e0.html",
-      "temp_href": 3,
-      "ep_href": 0,
-      "temp_titulo": 3,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp4e0.html",
-      "temp_href": 4,
-      "ep_href": 0,
-      "temp_titulo": 4,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp11e5_5.html",
-      "temp_href": 11,
-      "ep_href": 5,
-      "temp_titulo": 11,
-      "ep_titulo": 15
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e21.html",
-      "temp_href": 12,
-      "ep_href": 21,
-      "temp_titulo": 12,
-      "ep_titulo": 20
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://viniraveon.blogspot.com/2025/10/inix-naruto-shippuden-tp15e03.html",
-      "temp_href": 15,
-      "ep_href": 3,
-      "temp_titulo": 15,
-      "ep_titulo": 14
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "titulo_vs_cabecalho",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e6_6.html",
-      "temp_titulo": 12,
-      "ep_titulo": 6,
-      "temp_cab": 16,
-      "ep_texto": 6
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e8.html",
-      "temp_href": 17,
-      "ep_href": 8,
-      "temp_titulo": 17,
-      "ep_titulo": 7
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e8_38.html",
-      "temp_href": 17,
-      "ep_href": 8,
-      "temp_titulo": 17,
-      "ep_titulo": 9
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e10_6.html",
-      "temp_href": 17,
-      "ep_href": 10,
-      "temp_titulo": 17,
-      "ep_titulo": 11
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp18e16_6.html",
-      "temp_href": 18,
-      "ep_href": 16,
-      "temp_titulo": 18,
-      "ep_titulo": 17
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "slug": "naruto_shippuden",
-      "problemas": [
-        "T17: faltam episódios [8]"
-      ],
-      "encontrado": {
-        "T1": 32,
-        "T2": 21,
-        "T3": 18,
-        "T4": 17,
-        "T5": 24,
-        "T6": 31,
-        "T7": 8,
-        "T8": 24,
-        "T9": 21,
-        "T10": 25,
-        "T11": 21,
-        "T12": 32,
-        "T13": 20,
-        "T14": 25,
-        "T15": 28,
-        "T16": 13,
-        "T17": 10,
-        "T18": 21
-      }
-    },
-    {
-      "quando": "2026-12-28T09:51:58+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp1e30.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:53:54+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp5e21.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:55:31+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp5e22.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:56:31+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp5e23.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:57:02+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp5e24.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T09:57:33+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp14e04.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T10:04:37+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp14e04.html",
-      "serie": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html"
-    },
-    {
-      "quando": "2026-12-28T10:04:37+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "seguidos": 4
-    },
-    {
-      "quando": "2026-12-28T10:09:32+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13_13.html",
-      "temp_href": 1,
-      "ep_href": 13,
-      "temp_titulo": 1,
-      "ep_titulo": 15
-    },
-    {
-      "quando": "2026-12-28T10:09:32+00:00",
-      "tipo": "href_vs_texto",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
-      "numero_href": 20,
-      "numero_texto": 21,
-      "texto": "Episódio 21 - Motim na Capital"
-    },
-    {
-      "quando": "2026-12-28T10:09:32+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e25_13.html",
-      "temp_href": 1,
-      "ep_href": 25,
-      "temp_titulo": 1,
-      "ep_titulo": 26
-    },
-    {
-      "quando": "2026-12-28T10:09:32+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e26.html",
-      "temp_href": 1,
-      "ep_href": 26,
-      "temp_titulo": 1,
-      "ep_titulo": 27
-    },
-    {
-      "quando": "2026-12-28T10:09:32+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e29_13.html",
-      "temp_href": 1,
-      "ep_href": 29,
-      "temp_titulo": 1,
-      "ep_titulo": 30
-    },
-    {
-      "quando": "2026-12-28T10:09:32+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e33.html",
-      "temp_href": 1,
-      "ep_href": 33,
-      "temp_titulo": 1,
-      "ep_titulo": 31
-    },
-    {
-      "quando": "2026-12-28T10:09:32+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e32_13.html",
-      "temp_href": 1,
-      "ep_href": 32,
-      "temp_titulo": 1,
-      "ep_titulo": 33
-    },
-    {
-      "quando": "2026-12-28T10:09:32+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e49.html",
-      "temp_href": 1,
-      "ep_href": 49,
-      "temp_titulo": 1,
-      "ep_titulo": 48
-    },
-    {
-      "quando": "2026-12-28T10:14:01+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://vini7xgseries2.blogspot.com",
-      "posts": 2443,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-28T10:14:01+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/09/inix-black-clover-tp2e07_13.html",
-      "temp_href": 2,
-      "ep_href": 7,
-      "temp_titulo": 2,
-      "ep_titulo": 8
-    },
-    {
-      "quando": "2026-12-28T10:14:46+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e19.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T10:26:36+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e19.html",
-      "serie": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html"
-    },
-    {
-      "quando": "2026-12-28T10:26:36+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-28T10:28:29+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/the-end-of-fing-world-1-temporada.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-end-of-fing-world-tp1e0.html",
-      "temp_href": 1,
-      "ep_href": 0,
-      "temp_titulo": 1,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-28T10:28:29+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/the-end-of-fing-world-1-temporada.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-pacificador-tp2e04.html",
-      "temp_href": 2,
-      "ep_href": 4,
-      "temp_titulo": 1,
-      "ep_titulo": 4
-    },
-    {
-      "quando": "2026-12-28T10:29:11+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp1e0.html",
-      "temp_href": 1,
-      "ep_href": 0,
-      "temp_titulo": 1,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-28T10:29:11+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp2e0.html",
-      "temp_href": 2,
-      "ep_href": 0,
-      "temp_titulo": 2,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-28T10:29:11+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/lendas-do-amanha-legends-of-tomorrow.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-lendas-do-amanha-tp2e04_9.html",
-      "temp_href": 2,
-      "ep_href": 4,
-      "temp_titulo": 2,
-      "ep_titulo": 5
-    },
-    {
-      "quando": "2026-12-28T10:31:42+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniseries3.blogspot.com",
-      "posts": 1187,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-28T10:31:42+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp1e18_7.html",
-      "temp_href": 1,
-      "ep_href": 18,
-      "temp_titulo": 1,
-      "ep_titulo": 19
-    },
-    {
-      "quando": "2026-12-28T10:31:42+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp3e04_8.html",
-      "temp_href": 3,
-      "ep_href": 4,
-      "temp_titulo": 3,
-      "ep_titulo": 5
-    },
-    {
-      "quando": "2026-12-28T10:31:42+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "href": "https://viniseries3.blogspot.com/2025/09/inix-arqueiro-tp4e0.html",
-      "temp_href": 4,
-      "ep_href": 0,
-      "temp_titulo": 4,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-28T10:31:42+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-arqueiro-verde-arrow-2012.html",
-      "slug": "arqueiro_verde_arrow",
-      "problemas": [
-        "T4: faltam episódios [4]"
-      ],
-      "encontrado": {
-        "T1": 23,
-        "T2": 23,
-        "T3": 23,
-        "T4": 22
-      }
-    },
-    {
-      "quando": "2026-12-28T10:32:18+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-flash-2014.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/09/inix-flash-tp1e22_7.html",
-      "temp_href": 1,
-      "ep_href": 22,
-      "temp_titulo": 1,
-      "ep_titulo": 23
-    },
-    {
-      "quando": "2026-12-28T10:33:25+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-28T10:42:11+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/08/inix-minha-vida-com-familia-walter-tp2e01.html",
-      "serie": "https://www.vini7xgrave.site/2025/08/inix-minha-vida-com-familia-walter.html"
-    },
-    {
-      "quando": "2026-12-28T10:42:11+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/08/inix-minha-vida-com-familia-walter.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-28T10:44:01+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/blog-post_44.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp2e05_14.html",
-      "temp_href": 2,
-      "ep_href": 5,
-      "temp_titulo": 3,
-      "ep_titulo": 5
-    },
-    {
-      "quando": "2026-12-28T10:44:01+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/blog-post_44.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp2e06_22.html",
-      "temp_href": 2,
-      "ep_href": 6,
-      "temp_titulo": 3,
-      "ep_titulo": 6
-    },
-    {
-      "quando": "2026-12-28T10:44:01+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/blog-post_44.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e01_80.html",
-      "temp_href": 3,
-      "ep_href": 1,
-      "temp_titulo": 4,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-28T10:44:01+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/blog-post_44.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e02_52.html",
-      "temp_href": 3,
-      "ep_href": 2,
-      "temp_titulo": 4,
-      "ep_titulo": 2
-    },
-    {
-      "quando": "2026-12-28T10:44:01+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/blog-post_44.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e03_56.html",
-      "temp_href": 3,
-      "ep_href": 3,
-      "temp_titulo": 4,
-      "ep_titulo": 3
-    },
-    {
       "quando": "2026-12-28T10:44:01+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/04/blog-post_44.html",
@@ -4495,57 +3722,876 @@
       "tipo": "rate_limit",
       "url": "https://www.vini7xgrave.site/2025/06/inix-overlord-2017.html",
       "seguidos": 5
+    },
+    {
+      "quando": "2026-12-29T12:09:35+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-29T12:09:35+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-uma-familia-da-pesada.html",
+      "href": "https://viniraveon.blogspot.com/2026/01/inix-uma-familia-da-pesada-tp2e01.html",
+      "temp_href": 2,
+      "ep_href": 1,
+      "temp_titulo": 2,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2026-12-29T12:09:35+00:00",
+      "tipo": "episodio_duplicado",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-uma-familia-da-pesada.html",
+      "href": "https://viniraveon.blogspot.com/2026/01/inix-uma-familia-da-pesada-tp2e03.html",
+      "href_anterior": "https://viniraveon.blogspot.com/2026/01/inix-uma-familia-da-pesada-tp2e01.html",
+      "temp": 2,
+      "ep": 3
+    },
+    {
+      "quando": "2026-12-29T12:09:35+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-uma-familia-da-pesada.html",
+      "slug": "uma_familia_da_pesada",
+      "problemas": [
+        "T2: faltam episódios [1]"
+      ],
+      "encontrado": {
+        "T1": 7,
+        "T2": 20
+      }
+    },
+    {
+      "quando": "2026-12-29T12:09:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T12:12:25+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "serie": "https://www.vini7xgrave.site/2025/04/inix-uma-familia-da-pesada.html"
+    },
+    {
+      "quando": "2026-12-29T12:12:25+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-uma-familia-da-pesada.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-29T12:16:58+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-29T12:17:14+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T12:23:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
+      "serie": "https://www.vini7xgrave.site/2025/10/inix.html"
+    },
+    {
+      "quando": "2026-12-29T12:23:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/10/inix.html",
+      "seguidos": 2
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp1e08.html",
+      "temp_href": 1,
+      "ep_href": 8,
+      "temp_titulo": 1,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp2e05.html",
+      "temp_href": 2,
+      "ep_href": 5,
+      "temp_titulo": 2,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp3e0.html",
+      "temp_href": 3,
+      "ep_href": 0,
+      "temp_titulo": 3,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp4e0.html",
+      "temp_href": 4,
+      "ep_href": 0,
+      "temp_titulo": 4,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp11e5_5.html",
+      "temp_href": 11,
+      "ep_href": 5,
+      "temp_titulo": 11,
+      "ep_titulo": 15
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e21.html",
+      "temp_href": 12,
+      "ep_href": 21,
+      "temp_titulo": 12,
+      "ep_titulo": 20
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://viniraveon.blogspot.com/2025/10/inix-naruto-shippuden-tp15e03.html",
+      "temp_href": 15,
+      "ep_href": 3,
+      "temp_titulo": 15,
+      "ep_titulo": 14
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "titulo_vs_cabecalho",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e6_6.html",
+      "temp_titulo": 12,
+      "ep_titulo": 6,
+      "temp_cab": 16,
+      "ep_texto": 6
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e8.html",
+      "temp_href": 17,
+      "ep_href": 8,
+      "temp_titulo": 17,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e8_38.html",
+      "temp_href": 17,
+      "ep_href": 8,
+      "temp_titulo": 17,
+      "ep_titulo": 9
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e10_6.html",
+      "temp_href": 17,
+      "ep_href": 10,
+      "temp_titulo": 17,
+      "ep_titulo": 11
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp18e16_6.html",
+      "temp_href": 18,
+      "ep_href": 16,
+      "temp_titulo": 18,
+      "ep_titulo": 17
+    },
+    {
+      "quando": "2026-12-29T12:26:12+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "slug": "naruto_shippuden",
+      "problemas": [
+        "T17: faltam episódios [8]"
+      ],
+      "encontrado": {
+        "T1": 32,
+        "T2": 21,
+        "T3": 18,
+        "T4": 17,
+        "T5": 24,
+        "T6": 31,
+        "T7": 8,
+        "T8": 24,
+        "T9": 21,
+        "T10": 25,
+        "T11": 21,
+        "T12": 32,
+        "T13": 20,
+        "T14": 25,
+        "T15": 28,
+        "T16": 13,
+        "T17": 10,
+        "T18": 21
+      }
+    },
+    {
+      "quando": "2026-12-29T12:26:13+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp1e30.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T12:30:20+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp14e04.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T12:33:02+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp14e04.html",
+      "serie": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html"
+    },
+    {
+      "quando": "2026-12-29T12:33:02+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "seguidos": 3
+    },
+    {
+      "quando": "2026-12-29T12:36:32+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13_13.html",
+      "temp_href": 1,
+      "ep_href": 13,
+      "temp_titulo": 1,
+      "ep_titulo": 15
+    },
+    {
+      "quando": "2026-12-29T12:36:32+00:00",
+      "tipo": "href_vs_texto",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
+      "numero_href": 20,
+      "numero_texto": 21,
+      "texto": "Episódio 21 - Motim na Capital"
+    },
+    {
+      "quando": "2026-12-29T12:36:32+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e25_13.html",
+      "temp_href": 1,
+      "ep_href": 25,
+      "temp_titulo": 1,
+      "ep_titulo": 26
+    },
+    {
+      "quando": "2026-12-29T12:36:32+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e26.html",
+      "temp_href": 1,
+      "ep_href": 26,
+      "temp_titulo": 1,
+      "ep_titulo": 27
+    },
+    {
+      "quando": "2026-12-29T12:36:32+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e29_13.html",
+      "temp_href": 1,
+      "ep_href": 29,
+      "temp_titulo": 1,
+      "ep_titulo": 30
+    },
+    {
+      "quando": "2026-12-29T12:36:32+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e33.html",
+      "temp_href": 1,
+      "ep_href": 33,
+      "temp_titulo": 1,
+      "ep_titulo": 31
+    },
+    {
+      "quando": "2026-12-29T12:36:32+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e32_13.html",
+      "temp_href": 1,
+      "ep_href": 32,
+      "temp_titulo": 1,
+      "ep_titulo": 33
+    },
+    {
+      "quando": "2026-12-29T12:36:32+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e49.html",
+      "temp_href": 1,
+      "ep_href": 49,
+      "temp_titulo": 1,
+      "ep_titulo": 48
+    },
+    {
+      "quando": "2026-12-29T12:40:59+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-29T12:40:59+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/09/inix-black-clover-tp2e07_13.html",
+      "temp_href": 2,
+      "ep_href": 7,
+      "temp_titulo": 2,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-29T12:41:59+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T12:45:34+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20.html",
+      "serie": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html"
+    },
+    {
+      "quando": "2026-12-29T12:45:34+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/09/black-clover-1-temporada-sinopse-num.html",
+      "seguidos": 4
+    },
+    {
+      "quando": "2026-12-29T12:50:10+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-overlord-2017.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp1e11_93.html",
+      "temp_href": 1,
+      "ep_href": 11,
+      "temp_titulo": 1,
+      "ep_titulo": 12
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniseries3.blogspot.com/2025/05/inix-tp1e02.html",
+      "temp_href": 1,
+      "ep_href": 2,
+      "temp_titulo": 2,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniseries3.blogspot.com/2025/05/inix-tp1e03.html",
+      "temp_href": 1,
+      "ep_href": 3,
+      "temp_titulo": 2,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniseries3.blogspot.com/2025/05/inix-tp1e04.html",
+      "temp_href": 1,
+      "ep_href": 4,
+      "temp_titulo": 2,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "titulo_temporada_vence",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-inix-tp3e01.html",
+      "temp_titulo": 3,
+      "temp_pagina": 2,
+      "ep": 1
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "titulo_vs_cabecalho",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e02_27.html",
+      "temp_titulo": 3,
+      "ep_titulo": 2,
+      "temp_cab": 2,
+      "ep_texto": 2
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "titulo_temporada_vence",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e02_27.html",
+      "temp_titulo": 2,
+      "temp_pagina": 3,
+      "ep": 2
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "episodio_duplicado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e02_27.html",
+      "href_anterior": "https://viniseries3.blogspot.com/2025/05/inix-tp1e02.html",
+      "temp": 2,
+      "ep": 2
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "titulo_vs_cabecalho",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e03_27.html",
+      "temp_titulo": 3,
+      "ep_titulo": 3,
+      "temp_cab": 2,
+      "ep_texto": 3
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "episodio_duplicado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e03_27.html",
+      "href_anterior": "https://viniseries3.blogspot.com/2025/05/inix-tp1e03.html",
+      "temp": 2,
+      "ep": 3
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "titulo_vs_cabecalho",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e04_27.html",
+      "temp_titulo": 3,
+      "ep_titulo": 4,
+      "temp_cab": 2,
+      "ep_texto": 4
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "episodio_duplicado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e04_27.html",
+      "href_anterior": "https://viniseries3.blogspot.com/2025/05/inix-tp1e04.html",
+      "temp": 2,
+      "ep": 4
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "titulo_vs_cabecalho",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e05_28.html",
+      "temp_titulo": 3,
+      "ep_titulo": 5,
+      "temp_cab": 2,
+      "ep_texto": 5
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "episodio_duplicado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e05_28.html",
+      "href_anterior": "https://viniseries3.blogspot.com/2025/05/inix-tp2e05.html",
+      "temp": 2,
+      "ep": 5
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "titulo_vs_cabecalho",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e06_28.html",
+      "temp_titulo": 3,
+      "ep_titulo": 6,
+      "temp_cab": 2,
+      "ep_texto": 6
+    },
+    {
+      "quando": "2026-12-29T12:52:40+00:00",
+      "tipo": "episodio_duplicado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-round-6.html",
+      "href": "https://viniraveon.blogspot.com/2025/06/inix-tp3e06_28.html",
+      "href_anterior": "https://viniseries3.blogspot.com/2025/05/inix-tp2e06.html",
+      "temp": 2,
+      "ep": 6
+    },
+    {
+      "quando": "2026-12-29T12:53:04+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-alquimia-das-almas.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp1e16_14.html",
+      "temp_href": 1,
+      "ep_href": 16,
+      "temp_titulo": 1,
+      "ep_titulo": 17
+    },
+    {
+      "quando": "2026-12-29T12:53:48+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-com-carinho-kitty.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/05/inix-tp1e11.html",
+      "temp_href": 1,
+      "ep_href": 11,
+      "temp_titulo": 2,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-29T12:54:11+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-meu-demonio-favorito.html",
+      "href": "https://viniraveon.blogspot.com/2025/05/inix-tp1e09_38.html",
+      "temp_href": 1,
+      "ep_href": 9,
+      "temp_titulo": 1,
+      "ep_titulo": 10
+    },
+    {
+      "quando": "2026-12-29T12:54:11+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-meu-demonio-favorito.html",
+      "slug": "meu_demonio_favorito",
+      "problemas": [
+        "T1: faltam episódios [5]"
+      ],
+      "encontrado": {
+        "T1": 15
+      }
+    },
+    {
+      "quando": "2026-12-29T12:54:58+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-all-of-us-are-dead.html",
+      "href": "https://viniraveon.blogspot.com/2025/05/inix-tp1e04_83.html",
+      "temp_href": 1,
+      "ep_href": 4,
+      "temp_titulo": 1,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2026-12-29T12:55:19+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-cacadores-de-demonios.html",
+      "href": "https://viniraveon.blogspot.com/2025/05/inix-tp2e03_54.html",
+      "temp_href": 2,
+      "ep_href": 3,
+      "temp_titulo": 2,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-29T12:56:25+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-outsider.html",
+      "href": "https://viniraveon.blogspot.com/2025/05/inix-tp1e09_2.html",
+      "temp_href": 1,
+      "ep_href": 9,
+      "temp_titulo": 1,
+      "ep_titulo": 10
+    },
+    {
+      "quando": "2026-12-29T12:57:09+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-breaking-bad.html",
+      "href": "https://viniraveon.blogspot.com/2025/05/inix-tp4e06_2.html",
+      "temp_href": 4,
+      "ep_href": 6,
+      "temp_titulo": 4,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-29T12:57:09+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-breaking-bad.html",
+      "href": "https://viniraveon.blogspot.com/2025/05/inix-tp5e06_2.html",
+      "temp_href": 5,
+      "ep_href": 6,
+      "temp_titulo": 5,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-29T12:57:09+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-breaking-bad.html",
+      "href": "https://viniraveon.blogspot.com/2025/05/inix-tp5e08.html",
+      "temp_href": 5,
+      "ep_href": 8,
+      "temp_titulo": 5,
+      "ep_titulo": 9
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "titulo_vs_cabecalho",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp2e22_26.html",
+      "temp_titulo": 1,
+      "ep_titulo": 22,
+      "temp_cab": 2,
+      "ep_texto": 22
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e04_30.html",
+      "temp_href": 3,
+      "ep_href": 4,
+      "temp_titulo": 3,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e17_27.html",
+      "temp_href": 3,
+      "ep_href": 17,
+      "temp_titulo": 4,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e18_27.html",
+      "temp_href": 3,
+      "ep_href": 18,
+      "temp_titulo": 4,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e19_27.html",
+      "temp_href": 3,
+      "ep_href": 19,
+      "temp_titulo": 4,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e20.html",
+      "temp_href": 3,
+      "ep_href": 20,
+      "temp_titulo": 4,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e21.html",
+      "temp_href": 3,
+      "ep_href": 21,
+      "temp_titulo": 4,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp3e22.html",
+      "temp_href": 3,
+      "ep_href": 22,
+      "temp_titulo": 4,
+      "ep_titulo": 6
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e06_28.html",
+      "temp_href": 4,
+      "ep_href": 6,
+      "temp_titulo": 4,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp8e0.html",
+      "temp_href": 8,
+      "ep_href": 0,
+      "temp_titulo": 8,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp9e03_29.html",
+      "temp_href": 9,
+      "ep_href": 3,
+      "temp_titulo": 9,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://viniseries3.blogspot.com/2025/05/inix-tp14e0.html",
+      "temp_href": 14,
+      "ep_href": 0,
+      "temp_titulo": 14,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://viniseries3.blogspot.com/2025/05/inix-tp14e21.html",
+      "temp_href": 14,
+      "ep_href": 21,
+      "temp_titulo": 15,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-29T12:58:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-supernatural.html",
+      "href": "https://viniseries3.blogspot.com/2025/05/inix-tp2e02.html",
+      "temp_href": 2,
+      "ep_href": 2,
+      "temp_titulo": 15,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-29T12:59:41+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-festa-da-salsicha-comilandia.html",
+      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e06_54.html",
+      "temp_href": 1,
+      "ep_href": 6,
+      "temp_titulo": 1,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-29T13:04:06+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-29T13:04:27+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-29T13:04:48+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T13:08:33+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 149,
-      "ok": 107,
-      "429": 7,
+      "requisicoes": 178,
+      "ok": 119,
+      "429": 6,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 7,
-      "html_invalido": 0,
-      "serie_inconsistente": 2,
+      "falhas_definitivas": 6,
+      "html_invalido": 2,
+      "serie_inconsistente": 3,
       "conflitos": 0,
-      "proxy_fallback": 7,
-      "proxy_hit": 2,
-      "proxmint_listas": 22,
+      "proxy_fallback": 6,
+      "proxy_hit": 1,
+      "proxmint_listas": 21,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 429,
+      "skip_perfeito": 992,
       "feed_hit": 0,
-      "http_necessario": 17,
-      "playwright_skip": 10,
-      "episodios_tp_encontrados": 551,
-      "proxy_validados": 313,
+      "http_necessario": 21,
+      "playwright_skip": 9,
+      "episodios_tp_encontrados": 1161,
+      "proxy_validados": 298,
+      "temporadas_migradas": 0,
+      "temporadas_removidas": 1,
       "robo": "series",
-      "quando": "2026-12-29T07:37:12+00:00",
-      "duracao_min": 54.8
+      "quando": "2026-12-29T13:08:33+00:00",
+      "duracao_min": 75.2
     },
     "acumulado": {
-      "requisicoes": 3717,
-      "ok": 1737,
-      "429": 206,
+      "requisicoes": 3895,
+      "ok": 1856,
+      "429": 212,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 206,
-      "html_invalido": 23,
-      "serie_inconsistente": 30,
+      "falhas_definitivas": 212,
+      "html_invalido": 25,
+      "serie_inconsistente": 33,
       "conflitos": 0,
-      "proxy_fallback": 206,
-      "proxy_hit": 143,
-      "proxmint_listas": 479,
+      "proxy_fallback": 212,
+      "proxy_hit": 144,
+      "proxmint_listas": 500,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 8835,
+      "skip_perfeito": 9827,
       "feed_hit": 1,
-      "http_necessario": 391,
-      "playwright_skip": 150,
-      "episodios_tp_encontrados": 10683,
-      "proxy_validados": 2770,
+      "http_necessario": 412,
+      "playwright_skip": 159,
+      "episodios_tp_encontrados": 11844,
+      "proxy_validados": 3068,
       "temporadas_migradas": 2,
-      "temporadas_removidas": 5
+      "temporadas_removidas": 6
     }
   }
 }
