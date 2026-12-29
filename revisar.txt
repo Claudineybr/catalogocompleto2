@@ -1075,3 +1075,4 @@ https://www.vini7xgrave.site/2025/04/inix-uma-familia-da-pesada.html | série in
 https://www.vini7xgrave.site/2026/01/inix-suits-homens-de-terno-2011.html | série inconsistente (suits_homens_de_terno): T8: faltam episódios [6]
 https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html | série inconsistente (percy_jackson_e_os_olimpianos): T2: faltam episódios [4]
 https://www.vini7xgrave.site/2025/06/inix-dr-stone.html | série inconsistente (dr_stone): temporadas [5] existem em disco mas não foram achadas na página
+https://www.vini7xgrave.site/2025/05/inix-o-conta-da-aia.html | série inconsistente (o_conta_da_aia): T3: faltam episódios [3, 5]; T5: faltam episódios [5, 7, 8]
