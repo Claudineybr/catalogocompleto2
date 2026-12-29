@@ -21,7 +21,7 @@
     "nome_json": "Diários De Uma Apoticaria - T2E21 – Episódio 21 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
     "capa": "https://image.tmdb.org/t/p/original/lgI2UIRCFTq99dpSl8VhWGHqrWV.jpg",
-    "tentativas": 3
+    "tentativas": 4
   },
   {
     "arquivo": "diarios_de_uma_apoticaria_t02ep22.html",
@@ -29,7 +29,7 @@
     "nome_json": "Diários De Uma Apoticaria - T2E22 – Episódio 22 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/11/inix-tp02e22.html",
     "capa": "https://image.tmdb.org/t/p/original/lgI2UIRCFTq99dpSl8VhWGHqrWV.jpg",
-    "tentativas": 2
+    "tentativas": 3
   },
   {
     "arquivo": "mushuku_tensei_t02ep05.html",
@@ -37,7 +37,7 @@
     "nome_json": "Mushuku Tensei - T2E5 – Episódio 5 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep05_2.html",
     "capa": "https://image.tmdb.org/t/p/original/81j82xSVO8jXHsHVByQLYm2XZ3s.jpg",
-    "tentativas": 1
+    "tentativas": 2
   },
   {
     "arquivo": "mushuku_tensei_t02ep06.html",
@@ -45,7 +45,7 @@
     "nome_json": "Mushuku Tensei - T2E6 – Episódio 6 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
     "capa": "https://image.tmdb.org/t/p/original/81j82xSVO8jXHsHVByQLYm2XZ3s.jpg",
-    "tentativas": 1
+    "tentativas": 2
   },
   {
     "arquivo": "mushuku_tensei_t02ep08.html",
@@ -597,6 +597,38 @@
     "nome_json": "Game of Thrones (GOT) - T2E6 – Os Velhos Deuses e os Novos - 🍿Clau",
     "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e06_23.html",
     "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHWtW01TaBbNQEFZe-pWHGbCNX5xmroEgoptqlP6TmsD14mFeWiL-7G_N7w-ZMS6rcqJY-nN6aUkbi3n3iYAUxUxWZGBlBP65mMLA8TutgKqTLpqlr3NZ8Jv9DPyr6xeMzR_HWe_ziOGUC80HWA3nFzyj7tVr_bhbMkdeJ2OrXbwWDgJQVg2JT2J-AX7A/s320/nwFFvIpBpW3SNrAA4zmOv9gsIa1.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "star_contra_as_forcas_do_mal_t02ep12.html",
+    "stem": "star_contra_as_forcas_do_mal_t02ep12",
+    "nome_json": "Star Contra as Forças do Mal - T2E12 – \"Matemagia\" - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
+    "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM8c2-vxKS1TAYgoPXP_TaoK8sRsgBRa64r5Cv3Og0qAnA5_aezU1Phv_4AtxuqebT5hCN-VKfRMK3GwzrWSO_bKCQJnc7Uk3Akqabhe9ABFsDnVHM-4cONFQASP-bkZuxG045ExKTITR4f1F6whqfCUILxQ_FqFvKhE9mZgZYImOva_MQZ5glM0yWSUQ/s320/7bUrAlKnMJG4IRdFgjSrTatM072-1.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "cacador_de_demonios_t01ep03.html",
+    "stem": "cacador_de_demonios_t01ep03",
+    "nome_json": "Caçador de Demônios - T1E3 – Episódio 3 - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e03_6.html",
+    "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPEE7fLy48W-apGzinuCUhFTOqV5mch5KI939h6i7TPOOuSvHMawI1CNQnGMszNYWOhV8DVGb2Z_M4LYefBlKpcV-bIIjsTfDpGbrI8-7ilI_X31lUy46gY24XmuJl7NGNL_-O4I79gaxzV2hPgWK0qKe5WLgUdu6l66VFI89m9FvKMYdbnMJGmRjr50M/s320/ix1TAQUxrH87svQGE2mW7Eo6EOd.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "lost_t06ep17.html",
+    "stem": "lost_t06ep17",
+    "nome_json": "Lost - T6E17 – O Fim - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2025/04/inix-tp6e17.html",
+    "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRqVGtEgHLLSuz39_kk9Qlg-WxiVoiv3w8IA71Inif1kungIUdtkSTw4lTiYftXRCQb1ojkZ6dBCXqRlUe3XcsIRYWH5w7AnJ9wCDRXkG4Y0Ovvap2XeodaYEAEoQjRe4QH-TS1n66Vv1Q36gX87vPQOJfKBB6rIqcnLiumzM0FTKfYI8PzWKJ_-BfUIc/s320/images-1.jpeg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "lost_t06ep16.html",
+    "stem": "lost_t06ep16",
+    "nome_json": "Lost - T6E16 – O Motivo Pelo Qual Eles Morreram - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2025/04/inix-tp6e16.html",
+    "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRqVGtEgHLLSuz39_kk9Qlg-WxiVoiv3w8IA71Inif1kungIUdtkSTw4lTiYftXRCQb1ojkZ6dBCXqRlUe3XcsIRYWH5w7AnJ9wCDRXkG4Y0Ovvap2XeodaYEAEoQjRe4QH-TS1n66Vv1Q36gX87vPQOJfKBB6rIqcnLiumzM0FTKfYI8PzWKJ_-BfUIc/s320/images-1.jpeg",
     "tentativas": 1
   }
 ]
