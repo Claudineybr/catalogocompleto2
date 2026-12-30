@@ -1246,12 +1246,36 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T05:13:16+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-mudanca-de-habito-2-de-volta-ao.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T05:15:04+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/a-serie-velozes-e-furiosos.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T05:15:34+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2024/10/inix-minority-report-nova-lei.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 36,
-      "ok": 36,
+      "requisicoes": 32,
+      "ok": 32,
       "429": 0,
       "5xx": 0,
       "retries": 0,
@@ -1263,37 +1287,37 @@
       "proxy_hit": 0,
       "pausas_evitadas": 0,
       "http_realizados": 0,
-      "playwright_skip": 4,
+      "playwright_skip": 0,
       "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2026-12-29T02:47:05+00:00",
-      "duracao_min": 9.2
+      "quando": "2026-12-29T23:51:52+00:00",
+      "duracao_min": 7.8
     },
     "acumulado": {
-      "requisicoes": 2000,
-      "ok": 1757,
-      "429": 155,
+      "requisicoes": 2140,
+      "ok": 1890,
+      "429": 158,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 155,
+      "falhas_definitivas": 158,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 155,
-      "proxy_hit": 154,
+      "proxy_fallback": 158,
+      "proxy_hit": 157,
       "pausas_evitadas": 4246,
       "http_realizados": 59,
-      "playwright_skip": 236,
-      "proxmint_listas": 311,
+      "playwright_skip": 241,
+      "proxmint_listas": 317,
       "link_em_a_href": 23,
       "link_convertido_w2embed": 127,
       "multifilme_paginas": 13,
       "multifilme_arquivos": 0,
-      "proxy_validados": 1820
+      "proxy_validados": 1893
     }
   }
 }
