@@ -3,63 +3,6 @@
   "eventos": [
     {
       "quando": "2026-12-29T14:56:21+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T14:56:21+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp3e0.html",
-      "temp_href": 3,
-      "ep_href": 0,
-      "temp_titulo": 3,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-29T14:56:21+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp4e0.html",
-      "temp_href": 4,
-      "ep_href": 0,
-      "temp_titulo": 4,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-29T14:56:21+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp11e5_5.html",
-      "temp_href": 11,
-      "ep_href": 5,
-      "temp_titulo": 11,
-      "ep_titulo": 15
-    },
-    {
-      "quando": "2026-12-29T14:56:21+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e21.html",
-      "temp_href": 12,
-      "ep_href": 21,
-      "temp_titulo": 12,
-      "ep_titulo": 20
-    },
-    {
-      "quando": "2026-12-29T14:56:21+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://viniraveon.blogspot.com/2025/10/inix-naruto-shippuden-tp15e03.html",
-      "temp_href": 15,
-      "ep_href": 3,
-      "temp_titulo": 15,
-      "ep_titulo": 14
-    },
-    {
-      "quando": "2026-12-29T14:56:21+00:00",
       "tipo": "titulo_vs_cabecalho",
       "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
       "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e6_6.html",
@@ -4497,6 +4440,46 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/arc-act-tp01ep07.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T02:12:26+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-31T02:16:49+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T02:17:04+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2026-12-31T02:20:12+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T02:20:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/arc-act-tp01ep07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T02:22:35+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/arc-act-tp01ep07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
@@ -4520,32 +4503,32 @@
       "http_necessario": 4,
       "playwright_skip": 1,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 71,
+      "proxy_validados": 56,
       "robo": "series",
-      "quando": "2026-12-30T22:04:06+00:00",
-      "duracao_min": 19.0
+      "quando": "2026-12-31T02:22:35+00:00",
+      "duracao_min": 18.6
     },
     "acumulado": {
-      "requisicoes": 6036,
-      "ok": 3663,
-      "429": 366,
+      "requisicoes": 6106,
+      "ok": 3727,
+      "429": 367,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 366,
-      "html_invalido": 50,
+      "falhas_definitivas": 367,
+      "html_invalido": 52,
       "serie_inconsistente": 55,
       "conflitos": 0,
-      "proxy_fallback": 366,
+      "proxy_fallback": 367,
       "proxy_hit": 273,
-      "proxmint_listas": 795,
+      "proxmint_listas": 799,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 13846,
       "feed_hit": 3,
-      "http_necessario": 1241,
-      "playwright_skip": 357,
+      "http_necessario": 1245,
+      "playwright_skip": 358,
       "episodios_tp_encontrados": 17074,
-      "proxy_validados": 6530,
+      "proxy_validados": 6586,
       "temporadas_migradas": 23,
       "temporadas_removidas": 7
     }
