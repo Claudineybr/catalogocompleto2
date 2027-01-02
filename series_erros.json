@@ -2,59 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-29T15:44:43+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
-      "retentativa": true
-    },
-    {
-      "quando": "2026-12-29T15:56:41+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://marcosx7.blogspot.com",
-      "posts": 1653,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T15:57:11+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-29T15:59:02+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
-      "serie": "https://www.vini7xgrave.site/2025/10/inix.html"
-    },
-    {
-      "quando": "2026-12-29T15:59:02+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2025/10/inix.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-29T16:00:37+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp1e08.html",
-      "temp_href": 1,
-      "ep_href": 8,
-      "temp_titulo": 1,
-      "ep_titulo": 7
-    },
-    {
-      "quando": "2026-12-29T16:00:37+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp2e05.html",
-      "temp_href": 2,
-      "ep_href": 5,
-      "temp_titulo": 2,
-      "ep_titulo": 4
-    },
-    {
       "quando": "2026-12-29T16:09:05+00:00",
       "tipo": "feed_dominio",
       "url": "https://viniraveon.blogspot.com",
@@ -4342,22 +4289,70 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
       "retentativa": true
+    },
+    {
+      "quando": "2027-01-02T08:08:02+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T08:12:24+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T08:12:39+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T08:13:57+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2027-01-02T08:17:17+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T08:17:32+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T08:18:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 70,
+      "requisicoes": 71,
       "ok": 63,
-      "429": 1,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 2,
       "html_invalido": 2,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 0,
-      "proxmint_listas": 4,
+      "proxy_fallback": 2,
+      "proxy_hit": 1,
+      "proxmint_listas": 5,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4365,32 +4360,32 @@
       "http_necessario": 3,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 73,
+      "proxy_validados": 66,
       "robo": "series",
-      "quando": "2027-01-02T01:19:44+00:00",
-      "duracao_min": 18.9
+      "quando": "2027-01-02T08:18:37+00:00",
+      "duracao_min": 19.2
     },
     "acumulado": {
-      "requisicoes": 6725,
-      "ok": 4291,
-      "429": 382,
+      "requisicoes": 6796,
+      "ok": 4354,
+      "429": 384,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 382,
-      "html_invalido": 66,
+      "falhas_definitivas": 384,
+      "html_invalido": 68,
       "serie_inconsistente": 55,
       "conflitos": 0,
-      "proxy_fallback": 382,
-      "proxy_hit": 281,
-      "proxmint_listas": 841,
+      "proxy_fallback": 384,
+      "proxy_hit": 282,
+      "proxmint_listas": 846,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 13846,
       "feed_hit": 3,
-      "http_necessario": 1279,
+      "http_necessario": 1282,
       "playwright_skip": 371,
       "episodios_tp_encontrados": 17074,
-      "proxy_validados": 7198,
+      "proxy_validados": 7264,
       "temporadas_migradas": 23,
       "temporadas_removidas": 7
     }
